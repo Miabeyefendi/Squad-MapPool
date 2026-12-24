@@ -3,7 +3,8 @@
     python src/main.py
 
 Writes src/configs/pools/, design/charts/, src/configs/results.json and the release zips in
-releases/, then replaces the blocks between <!-- BEGIN:x --> and <!-- END:x --> in README.md.
+releases/, then replaces the blocks between <!-- BEGIN:x --> and <!-- END:x --> in README.md
+and in its translations in docs/locales/.
 """
 import json
 import os
@@ -16,7 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from core import model  # noqa: E402
 from core.model import MAPS, TOP3, TOP5, SHARE, LAYERS, LAYER_B, STATS, size_class, BIOME  # noqa: E402
 from core.pools import build, best, trend  # noqa: E402
-from utils import release, svg  # noqa: E402
+from utils import locales, release, svg  # noqa: E402
 
 ROOT = os.path.dirname(model.ROOT)
 POOL_DIR = os.path.join(ROOT, "src", "configs", "pools")
@@ -194,6 +195,15 @@ def replace_block(text, name, body):
     return pat.sub(lambda m: m.group(1) + body + "\n" + m.group(2), text)
 
 
+def fill(path, blocks):
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    for name, body in blocks.items():
+        text = replace_block(text, name, body)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
 def main():
     pools = build()
     for p in pools:
@@ -212,14 +222,10 @@ def main():
     sums = release.build_zips(pools, POOL_DIR, rel_dir, res)
     with open(os.path.join(rel_dir, "RELEASE-NOTES.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write(release.notes(pools, res))
-    if os.path.exists(README):
-        with open(README, encoding="utf-8") as f:
-            text = f.read()
-        text = replace_block(text, "download", release.readme_block(sums))
-        text = replace_block(text, "data", data_block())
-        text = replace_block(text, "pools", pools_block(pools, res))
-        with open(README, "w", encoding="utf-8", newline="\n") as f:
-            f.write(text)
+    blocks = {"download": release.readme_block(sums), "data": data_block(), "pools": pools_block(pools, res)}
+    fill(README, blocks)
+    for lang in locales.LANGS:
+        fill(os.path.join(ROOT, "docs", "locales", f"README_{lang.upper()}.md"), locales.translate(blocks, lang))
     for p in pools:
         r = res[p.key]
         print(f"{p.key:28} top3 {r['top3']:5.1f}  in3 {r['top3_in3']:5.1f}  day {r['maps_day']:4.1f}  "

@@ -1,0 +1,338 @@
+{
+ "Every pool is a separate zip on the [release page]({}). Not sure which one? Take **Recommended-Day-Evening.zip**. Each zip has the cfg files, the VoteConfig lines and a `HOW-TO-INSTALL.txt`.": {
+  "tr": "Her pool, [sürüm sayfasında]({}) ayrı bir zip olarak durur. Hangisini alacağından emin değilsen **Recommended-Day-Evening.zip** dosyasını al. Her zip'te cfg dosyaları, VoteConfig satırları ve bir `HOW-TO-INSTALL.txt` var.",
+  "es": "Cada pool es un zip aparte en la [página de la versión]({}). ¿No sabes cuál elegir? Descarga **Recommended-Day-Evening.zip**. Cada zip trae los archivos cfg, las líneas de VoteConfig y un `HOW-TO-INSTALL.txt`.",
+  "zh": "每个图池都是[发布页面]({})上的一个独立 zip。不确定选哪个？就用 **Recommended-Day-Evening.zip**。每个 zip 都包含 cfg 文件、VoteConfig 配置行和一份 `HOW-TO-INSTALL.txt`。",
+  "ru": "Каждый пул лежит отдельным архивом на [странице релиза]({}). Не знаете, какой выбрать? Берите **Recommended-Day-Evening.zip**. В каждом архиве есть файлы cfg, строки для VoteConfig и `HOW-TO-INSTALL.txt`."
+ },
+ "The zips only hold text files (cfg and txt). They are made by `python src/main.py`, which writes them to `releases/` with a fixed date and file order, so you can build them yourself and compare the SHA-256.": {
+  "tr": "Zip'lerin içinde yalnız metin dosyaları (cfg ve txt) var. Onları `python src/main.py` üretir, sabit tarih ve dosya sırasıyla `releases/` klasörüne yazar. Yani kendin üretip SHA-256 değerlerini karşılaştırabilirsin.",
+  "es": "Los zips solo contienen archivos de texto (cfg y txt). Los genera `python src/main.py`, que los escribe en `releases/` con una fecha y un orden de archivos fijos, así que puedes generarlos tú mismo y comparar el SHA-256.",
+  "zh": "这些 zip 只包含文本文件（cfg 和 txt）。它们由 `python src/main.py` 生成，并以固定的日期和文件顺序写入 `releases/`，因此你可以自己构建并比对 SHA-256。",
+  "ru": "В архивах только текстовые файлы (cfg и txt). Их создаёт `python src/main.py`: он пишет их в `releases/` с фиксированной датой и порядком файлов, поэтому вы можете собрать их сами и сравнить SHA-256."
+ },
+ "<summary>SHA-256 of every zip</summary>": {
+  "tr": "<summary>Bütün zip'lerin SHA-256 değerleri</summary>",
+  "es": "<summary>SHA-256 de cada zip</summary>",
+  "zh": "<summary>所有 zip 的 SHA-256</summary>",
+  "ru": "<summary>SHA-256 всех архивов</summary>"
+ },
+ "| File | SHA-256 |": {
+  "tr": "| Dosya | SHA-256 |",
+  "es": "| Archivo | SHA-256 |",
+  "zh": "| 文件 | SHA-256 |",
+  "ru": "| Файл | SHA-256 |"
+ },
+ "Source: MySquadStats API, vanilla servers. Window A: {} to {} ({} matches). Window B: {} to {} ({} matches). The API allows 92 days per request.": {
+  "tr": "Kaynak: MySquadStats API, vanilla sunucular. A dönemi: {} ile {} arası ({} maç). B dönemi: {} ile {} arası ({} maç). API tek istekte 92 güne izin veriyor.",
+  "es": "Fuente: API de MySquadStats, servidores vanilla. Periodo A: del {} al {} ({} partidas). Periodo B: del {} al {} ({} partidas). La API permite 92 días por petición.",
+  "zh": "来源：MySquadStats API，原版服务器。时段 A：{} 至 {}（{} 场）。时段 B：{} 至 {}（{} 场）。该 API 每次请求最多允许 92 天。",
+  "ru": "Источник: API MySquadStats, ванильные серверы. Период A: с {} по {} (матчей: {}). Период B: с {} по {} (матчей: {}). API отдаёт не более 92 дней за запрос."
+ },
+ "**Game modes**": {
+  "tr": "**Oyun modları**",
+  "es": "**Modos de juego**",
+  "zh": "**游戏模式**",
+  "ru": "**Режимы игры**"
+ },
+ "| Mode | Matches A | Matches B | Share B |": {
+  "tr": "| Mod | Maç A | Maç B | Pay B |",
+  "es": "| Modo | Partidas A | Partidas B | Cuota B |",
+  "zh": "| 模式 | 场次 A | 场次 B | 占比 B |",
+  "ru": "| Режим | Матчи A | Матчи B | Доля B |"
+ },
+ "**Maps** (share of matches on the 23 vanilla maps, change = share B against share A)": {
+  "tr": "**Haritalar** (23 vanilla haritadaki maçların payı, değişim = A payına göre B payı)",
+  "es": "**Mapas** (cuota de partidas en los 23 mapas vanilla, cambio = cuota B frente a cuota A)",
+  "zh": "**地图**（在 23 张原版地图中的场次占比，变化 = 占比 B 相对于占比 A）",
+  "ru": "**Карты** (доля матчей на 23 ванильных картах, изменение = доля B относительно доли A)"
+ },
+ "| # | Map | Matches B | Share B | Change | Size | Biome |": {
+  "tr": "| # | Harita | Maç B | Pay B | Değişim | Boyut | Biyom |",
+  "es": "| # | Mapa | Partidas B | Cuota B | Cambio | Tamaño | Bioma |",
+  "zh": "| # | 地图 | 场次 B | 占比 B | 变化 | 大小 | 地貌 |",
+  "ru": "| # | Карта | Матчи B | Доля B | Изменение | Размер | Биом |"
+ },
+ " km (small) |": {
+  "tr": " km (küçük) |",
+  "es": " km (pequeño) |",
+  "zh": " km（小型）|",
+  "ru": " км (маленькая) |"
+ },
+ " km (medium) |": {
+  "tr": " km (orta) |",
+  "es": " km (mediano) |",
+  "zh": " km（中型）|",
+  "ru": " км (средняя) |"
+ },
+ " km (large) |": {
+  "tr": " km (büyük) |",
+  "es": " km (grande) |",
+  "zh": " km（大型）|",
+  "ru": " км (большая) |"
+ },
+ " km (massive) |": {
+  "tr": " km (çok büyük) |",
+  "es": " km (enorme) |",
+  "zh": " km（超大型）|",
+  "ru": " км (огромная) |"
+ },
+ "| Forest |": {
+  "tr": "| Orman |",
+  "es": "| Bosque |",
+  "zh": "| 森林 |",
+  "ru": "| Лес |"
+ },
+ "| Desert |": {
+  "tr": "| Çöl |",
+  "es": "| Desierto |",
+  "zh": "| 沙漠 |",
+  "ru": "| Пустыня |"
+ },
+ "| Snow |": {
+  "tr": "| Kar |",
+  "es": "| Nieve |",
+  "zh": "| 雪地 |",
+  "ru": "| Снег |"
+ },
+ "**Layer versions per map** (matches in window B, most played first)": {
+  "tr": "**Harita başına layer sürümleri** (B dönemindeki maçlar, en çok oynanan önce)",
+  "es": "**Versiones de layer por mapa** (partidas en el periodo B, primero las más jugadas)",
+  "zh": "**每张地图的图层版本**（时段 B 的场次，按游玩次数从高到低）",
+  "ru": "**Версии слоёв по картам** (матчи за период B, сначала самые популярные)"
+ },
+ "| Map | RAAS | Invasion | Best Invasion |": {
+  "tr": "| Harita | RAAS | Invasion | En iyi Invasion |",
+  "es": "| Mapa | RAAS | Invasion | Mejor Invasion |",
+  "zh": "| 地图 | RAAS | Invasion | 最佳 Invasion |",
+  "ru": "| Карта | RAAS | Invasion | Лучший Invasion |"
+ },
+ "| none |": {
+  "tr": "| yok |",
+  "es": "| ninguna |",
+  "zh": "| 无 |",
+  "ru": "| нет |"
+ },
+ "**Rising:**": {
+  "tr": "**Yükselenler:**",
+  "es": "**Suben:**",
+  "zh": "**上升：**",
+  "ru": "**Растут:**"
+ },
+ "**Falling:**": {
+  "tr": "**Düşenler:**",
+  "es": "**Bajan:**",
+  "zh": "**下降：**",
+  "ru": "**Падают:**"
+ },
+ "Check of the model: the \"today\" pool gives a big 3 share of {}% and a top 5 share of {}%. Real servers in window B: {}% and {}% (of the 23 maps).": {
+  "tr": "Modelin kontrolü: \"bugün\" pool'unda büyük 3 payı %{}, ilk 5 payı %{} çıkıyor. B döneminde gerçek sunucularda %{} ve %{} (23 harita içinde).",
+  "es": "Comprobación del modelo: el pool \"hoy\" da a los 3 grandes una cuota del {}% y al top 5 una del {}%. Servidores reales en el periodo B: {}% y {}% (sobre los 23 mapas).",
+  "zh": "模型校验：“现状”图池得出的三大图占比为 {}%，前五地图占比为 {}%。时段 B 的真实服务器分别为 {}% 和 {}%（按 23 张地图计算）。",
+  "ru": "Проверка модели: в пуле «Сейчас» доля большой тройки составляет {}%, доля топ-5 составляет {}%. На реальных серверах за период B: {}% и {}% (среди 23 карт)."
+ },
+ "| Pool | Layers | Vote | Big 3 share | Big 3 next round | Big 3 in 3 rounds | Maps / day | Maps / week | RAAS | Rules relaxed |": {
+  "tr": "| Pool | Layer | Oylama | Büyük 3 payı | Sonraki raundda büyük 3 | 3 raund içinde büyük 3 | Harita / gün | Harita / hafta | RAAS | Gevşetilen kural |",
+  "es": "| Pool | Layers | Votación | Cuota de los 3 grandes | 3 grandes en la ronda siguiente | 3 grandes en 3 rondas | Mapas / día | Mapas / semana | RAAS | Reglas relajadas |",
+  "zh": "| 图池 | 图层 | 投票 | 三大图占比 | 下一局又是三大图 | 3 局内又是三大图 | 地图 / 天 | 地图 / 周 | RAAS | 放宽规则 |",
+  "ru": "| Пул | Слои | Голосование | Доля большой тройки | Тройка в следующем раунде | Тройка в течение 3 раундов | Карт / день | Карт / неделя | RAAS | Правила ослаблены |"
+ },
+ "I, skip ": {
+  "tr": "I, atlama ",
+  "es": "I, salto ",
+  "zh": "I，跳过 ",
+  "ru": "I, пропуск "
+ },
+ ", biome |": {
+  "tr": ", biyom |",
+  "es": ", bioma |",
+  "zh": "，地貌 |",
+  "ru": ", биом |"
+ },
+ "Today (model of a default vote server)": {
+  "tr": "Bugün (varsayılan oylama sunucusunun modeli)",
+  "es": "Hoy (modelo de un servidor con la votación por defecto)",
+  "zh": "现状（默认投票服务器的模型）",
+  "ru": "Сейчас (модель сервера с голосованием по умолчанию)"
+ },
+ "Weekly plan, 4 weeks": {
+  "tr": "Haftalık plan, 4 hafta",
+  "es": "Plan semanal, 4 semanas",
+  "zh": "每周计划，4 周",
+  "ru": "Недельный план, 4 недели"
+ },
+ "Weekly plan, 5 weeks": {
+  "tr": "Haftalık plan, 5 hafta",
+  "es": "Plan semanal, 5 semanas",
+  "zh": "每周计划，5 周",
+  "ru": "Недельный план, 5 недель"
+ },
+ "Day / evening pool": {
+  "tr": "Gündüz / akşam pool'u",
+  "es": "Pool de día / noche",
+  "zh": "白天 / 晚间图池",
+  "ru": "Пул «день / вечер»"
+ },
+ "All maps, best version": {
+  "tr": "Bütün haritalar, en iyi sürüm",
+  "es": "Todos los mapas, mejor versión",
+  "zh": "所有地图，最佳版本",
+  "ru": "Все карты, лучшая версия"
+ },
+ "RAAS only, best version": {
+  "tr": "Yalnız RAAS, en iyi sürüm",
+  "es": "Solo RAAS, mejor versión",
+  "zh": "仅 RAAS，最佳版本",
+  "ru": "Только RAAS, лучшая версия"
+ },
+ "Invasion only, best version": {
+  "tr": "Yalnız Invasion, en iyi sürüm",
+  "es": "Solo Invasion, mejor versión",
+  "zh": "仅 Invasion，最佳版本",
+  "ru": "Только Invasion, лучшая версия"
+ },
+ "Large and massive maps": {
+  "tr": "Büyük ve çok büyük haritalar",
+  "es": "Mapas grandes y enormes",
+  "zh": "大型和超大型地图",
+  "ru": "Большие и огромные карты"
+ },
+ "Medium maps": {
+  "tr": "Orta boy haritalar",
+  "es": "Mapas medianos",
+  "zh": "中型地图",
+  "ru": "Средние карты"
+ },
+ "Small maps": {
+  "tr": "Küçük haritalar",
+  "es": "Mapas pequeños",
+  "zh": "小型地图",
+  "ru": "Маленькие карты"
+ },
+ "Variety cycle, {} weeks": {
+  "tr": "Çeşitlilik döngüsü, {} hafta",
+  "es": "Ciclo de variedad, {} semanas",
+  "zh": "多样循环，{} 周",
+  "ru": "Цикл «Разнообразие», {} нед."
+ },
+ "Favorites cycle, {} weeks": {
+  "tr": "Favoriler döngüsü, {} hafta",
+  "es": "Ciclo de favoritos, {} semanas",
+  "zh": "热门循环，{} 周",
+  "ru": "Цикл «Популярные», {} нед."
+ },
+ "Low variety cycle, {} weeks": {
+  "tr": "Düşük çeşitlilik döngüsü, {} hafta",
+  "es": "Ciclo de poca variedad, {} semanas",
+  "zh": "低多样循环，{} 周",
+  "ru": "Цикл «Мало разнообразия», {} нед."
+ },
+ "Seed pool (low player count)": {
+  "tr": "Seed pool'u (az oyuncu)",
+  "es": "Pool de seed (pocos jugadores)",
+  "zh": "暖服图池（低人数）",
+  "ru": "Сид-пул (мало игроков)"
+ },
+ "Biome balanced": {
+  "tr": "Biyom dengeli",
+  "es": "Equilibrio de biomas",
+  "zh": "地貌均衡",
+  "ru": "Баланс биомов"
+ },
+ "Rising and reworked maps": {
+  "tr": "Yükselen ve yenilenen haritalar",
+  "es": "Mapas en alza y renovados",
+  "zh": "热度上升和重制的地图",
+  "ru": "Растущие и переработанные карты"
+ },
+ "Discovery": {
+  "tr": "Keşif",
+  "es": "Descubrimiento",
+  "zh": "探索",
+  "ru": "Открытия"
+ },
+ "All RAAS and Invasion layers, 4 RAAS + 2 Invasion, MapSkipRounds=1, no biome rule. Used as the baseline in every chart.": {
+  "tr": "Bütün RAAS ve Invasion layer'ları, 4 RAAS + 2 Invasion, MapSkipRounds=1, biyom kuralı yok. Her grafikte karşılaştırma tabanı olarak kullanılır.",
+  "es": "Todos los layers de RAAS e Invasion, 4 RAAS + 2 Invasion, MapSkipRounds=1, sin regla de bioma. Es la referencia en todos los gráficos.",
+  "zh": "包含所有 RAAS 和 Invasion 图层，4 个 RAAS + 2 个 Invasion，MapSkipRounds=1，没有地貌规则。在所有图表中作为基准。",
+  "ru": "Все слои RAAS и Invasion, 4 RAAS + 2 Invasion, MapSkipRounds=1, без правила биомов. Служит точкой отсчёта на всех графиках."
+ },
+ "One big map per week (Gorodok and Yehorivka share week 4). All other maps every week.": {
+  "tr": "Haftada bir büyük harita (Gorodok ve Yehorivka 4. haftayı paylaşır). Diğer bütün haritalar her hafta var.",
+  "es": "Un mapa grande por semana (Gorodok y Yehorivka comparten la semana 4). Todos los demás mapas, cada semana.",
+  "zh": "每周一张大热地图（Gorodok 和 Yehorivka 同在第 4 周）。其他地图每周都有。",
+  "ru": "Одна большая карта в неделю (Gorodok и Yehorivka делят 4-ю неделю). Все остальные карты доступны каждую неделю."
+ },
+ "Same as the 4 week plan, but Gorodok and Yehorivka get their own week.": {
+  "tr": "4 haftalık planla aynı, ama Gorodok ve Yehorivka'nın kendi haftaları var.",
+  "es": "Igual que el plan de 4 semanas, pero Gorodok y Yehorivka tienen su propia semana.",
+  "zh": "与 4 周计划相同，但 Gorodok 和 Yehorivka 各占一周。",
+  "ru": "То же, что план на 4 недели, но у Gorodok и Yehorivka по своей неделе."
+ },
+ "Day: Narva + Gorodok. Evening: Mutaha + Fallujah + Yehorivka. Same other maps. Uses NightTime in VoteConfig.cfg.": {
+  "tr": "Gündüz: Narva + Gorodok. Akşam: Mutaha + Fallujah + Yehorivka. Diğer haritalar aynı. VoteConfig.cfg içindeki NightTime ayarını kullanır.",
+  "es": "Día: Narva + Gorodok. Noche: Mutaha + Fallujah + Yehorivka. Los demás mapas son los mismos. Usa NightTime en VoteConfig.cfg.",
+  "zh": "白天：Narva + Gorodok。晚间：Mutaha + Fallujah + Yehorivka。其他地图相同。使用 VoteConfig.cfg 中的 NightTime。",
+  "ru": "День: Narva + Gorodok. Вечер: Mutaha + Fallujah + Yehorivka. Остальные карты одинаковые. Использует NightTime в VoteConfig.cfg."
+ },
+ "Every map once: its most played RAAS and its most played Invasion layer.": {
+  "tr": "Her harita bir kez: en çok oynanan RAAS ve en çok oynanan Invasion layer'ı.",
+  "es": "Cada mapa una vez: su layer de RAAS y su layer de Invasion más jugados.",
+  "zh": "每张地图各出现一次：其最热门的 RAAS 图层和最热门的 Invasion 图层。",
+  "ru": "Каждая карта один раз: самый популярный слой RAAS и самый популярный слой Invasion."
+ },
+ "Most played RAAS layer of every map. No Invasion.": {
+  "tr": "Her haritanın en çok oynanan RAAS layer'ı. Invasion yok.",
+  "es": "El layer de RAAS más jugado de cada mapa. Sin Invasion.",
+  "zh": "每张地图最热门的 RAAS 图层。没有 Invasion。",
+  "ru": "Самый популярный слой RAAS каждой карты. Без Invasion."
+ },
+ "Most played Invasion layer of every map that has Invasion.": {
+  "tr": "Invasion'ı olan her haritanın en çok oynanan Invasion layer'ı.",
+  "es": "El layer de Invasion más jugado de cada mapa que tiene Invasion.",
+  "zh": "每张有 Invasion 的地图中最热门的 Invasion 图层。",
+  "ru": "Самый популярный слой Invasion каждой карты, где есть Invasion."
+ },
+ "Maps of 4 km and more: {}.": {
+  "tr": "4 km ve üstü haritalar: {}.",
+  "es": "Mapas de 4 km o más: {}.",
+  "zh": "4 km 及以上的地图：{}。",
+  "ru": "Карты от 4 км: {}."
+ },
+ "Only {}. 4 maps can not fill 6 options with different maps, so 4 options and UniqueMap=false.": {
+  "tr": "Yalnız {}. 4 harita, 6 seçeneği farklı haritalarla dolduramaz. Bu yüzden 4 seçenek ve UniqueMap=false.",
+  "es": "Solo {}. Con 4 mapas no se pueden llenar 6 opciones con mapas distintos, así que hay 4 opciones y UniqueMap=false.",
+  "zh": "仅 {}。4 张地图无法用不同的地图填满 6 个选项，所以设为 4 个选项，并且 UniqueMap=false。",
+  "ru": "Только {}. 4 карты не могут заполнить 6 вариантов разными картами, поэтому вариантов 4 и UniqueMap=false."
+ },
+ "Only {}. 4 options.": {
+  "tr": "Yalnız {}. 4 seçenek.",
+  "es": "Solo {}. 4 opciones.",
+  "zh": "仅 {}。4 个选项。",
+  "ru": "Только {}. 4 варианта."
+ },
+ "Small and fast RAAS maps for LayerVotingLowPlayers.cfg, used while the server fills up.": {
+  "tr": "LayerVotingLowPlayers.cfg için küçük ve hızlı RAAS haritaları. Sunucu dolarken kullanılır.",
+  "es": "Mapas de RAAS pequeños y rápidos para LayerVotingLowPlayers.cfg, que se usan mientras el servidor se llena.",
+  "zh": "用于 LayerVotingLowPlayers.cfg 的小型快节奏 RAAS 地图，在服务器人数还没满时使用。",
+  "ru": "Маленькие и быстрые карты RAAS для LayerVotingLowPlayers.cfg. Используются, пока сервер наполняется."
+ },
+ "Forest maps get 1 layer, desert maps get all RAAS + best Invasion, Goose Bay (snow) gets all its layers. Desert and forest end up close to half and half.": {
+  "tr": "Orman haritalarına 1 layer, çöl haritalarına bütün RAAS'lar + en iyi Invasion, Goose Bay'e (kar) bütün layer'ları verilir. Çöl ve orman yarı yarıya yaklaşır.",
+  "es": "Los mapas de bosque tienen 1 layer, los de desierto todos los de RAAS + el mejor Invasion, y Goose Bay (nieve) todos sus layers. Desierto y bosque quedan casi mitad y mitad.",
+  "zh": "森林地图各 1 个图层，沙漠地图包含全部 RAAS + 最佳 Invasion，Goose Bay（雪地）包含其全部图层。沙漠和森林最终接近各占一半。",
+  "ru": "У лесных карт по 1 слою, у пустынных все RAAS + лучший Invasion, у Goose Bay (снег) все её слои. Пустыня и лес получаются почти поровну."
+ },
+ "Maps outside the big 3 that grew in the last 3 months ({}) with all their RAAS and Invasion layers. Other maps with only their best RAAS.": {
+  "tr": "Büyük 3 dışında son 3 ayda yükselen haritalar ({}), bütün RAAS ve Invasion layer'larıyla. Diğer haritalar yalnız en iyi RAAS'larıyla.",
+  "es": "Mapas fuera de los 3 grandes que crecieron en los últimos 3 meses ({}), con todos sus layers de RAAS e Invasion. Los demás mapas, solo con su mejor RAAS.",
+  "zh": "三大图之外、最近 3 个月占比上升的地图（{}），包含其全部 RAAS 和 Invasion 图层。其他地图只有最佳 RAAS。",
+  "ru": "Карты вне большой тройки, выросшие за последние 3 месяца ({}), со всеми слоями RAAS и Invasion. Остальные карты только с лучшим RAAS."
+ },
+ "The less played half of the maps with all their layers. The popular half with only one RAAS layer each, so they still show up.": {
+  "tr": "Haritaların az oynanan yarısı bütün layer'larıyla. Popüler yarı yalnız birer RAAS layer'ıyla, yani yine de çıkıyorlar.",
+  "es": "La mitad menos jugada de los mapas, con todos sus layers. La mitad popular, con un solo layer de RAAS cada uno, para que sigan apareciendo.",
+  "zh": "较冷门的一半地图包含其全部图层。热门的一半各只有一个 RAAS 图层，所以仍会出现。",
+  "ru": "Менее популярная половина карт со всеми слоями. У популярной половины только по одному слою RAAS, поэтому они всё равно появляются."
+ }
+}

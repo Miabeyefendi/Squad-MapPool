@@ -1,5 +1,7 @@
 # Squad Map Pool
 
+**English** · [Türkçe](./docs/locales/README_TR.md) · [Español](./docs/locales/README_ES.md) · [简体中文](./docs/locales/README_ZH.md) · [Русский](./docs/locales/README_RU.md)
+
 Vote pool configs for Squad servers, and a simulation of each one.
 
 On most vanilla servers Narva, Mutaha and Fallujah are about a third of all rounds. When one of them is played, one of the other two is very often back within the next 3 rounds. The pools here try to spread these maps out without taking them away, and use only the server's own cfg files. No plugin is needed.
@@ -267,4 +269,4 @@ Python 3.10 or newer, no packages.
 python src/main.py
 ```
 
-This rebuilds every cfg in `src/configs/pools/`, runs all simulations, writes the charts to `design/charts/` and the numbers to `src/configs/results.json`, and fills the tables in this README. The pools are defined in [`src/core/pools.py`](src/core/pools.py), the model is in [`src/core/model.py`](src/core/model.py).
+This rebuilds every cfg in `src/configs/pools/`, runs all simulations, writes the charts to `design/charts/` and the numbers to `src/configs/results.json`, and fills the tables in this README and its translations. The pools are defined in [`src/core/pools.py`](src/core/pools.py), the model is in [`src/core/model.py`](src/core/model.py).
