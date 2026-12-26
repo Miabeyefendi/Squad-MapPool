@@ -7,8 +7,11 @@ import os
 import zipfile
 
 REPO = "https://github.com/Miabeyefendi/Squad-MapPool"
-VERSION = "v1.0.0"
-STAMP = (2026, 11, 21, 0, 0, 0)
+VERSION = "v1.1.0"
+STAMP = (2026, 12, 26, 0, 0, 0)
+NEWS = ("**New in 1.1.0:** Oskil River, the map from Squad 10.7. It is in every pool except Medium-Maps, Small-Maps and "
+        "Seed-Low-Players. In the Variety and Low-Variety cycles it is only in some of the weeks. If you already use a pool from "
+        "1.0.0, replace the `LayerVoting*.cfg` files. The VoteConfig lines are the same.")
 
 # key -> (zip name, what it does, good for)
 INFO = {
@@ -22,7 +25,7 @@ INFO = {
                     "A clean all-maps pool without the weak layer versions."),
     "05-raas-best": ("Only-RAAS", "Most played RAAS layer of every map. No Invasion.", "RAAS only servers."),
     "06-invasion-best": ("Only-Invasion", "Most played Invasion layer of every map. No RAAS.", "Invasion nights or Invasion servers."),
-    "07-size-large": ("Big-Maps", "Only maps of 4 km and more (Gorodok, Black Coast, Yehorivka, Skorpo and more).",
+    "07-size-large": ("Big-Maps", "Only maps of 4 km and more (Gorodok, Black Coast, Yehorivka, Oskil River and more).",
                       "Vehicle heavy servers and long rounds."),
     "08-size-medium": ("Medium-Maps", "Only Narva, Mutaha, Fallujah and Anvil. 4 vote options.", "Events. Too few maps for every day."),
     "09-size-small": ("Small-Maps", "Only Sumari, Logar, Fools Road, Mestia and Kokan. 4 vote options.",
@@ -30,7 +33,7 @@ INFO = {
     "13-seed-low-players": ("Seed-Low-Players", "Small, fast RAAS maps while the server fills up (LayerVotingLowPlayers.cfg).",
                             "Add this to any other pool for seeding."),
     "14-biome-balanced": ("Biome-Balanced", "Desert and forest maps about half and half.", "Servers that want less forest in a row."),
-    "15-rising": ("Rising-Maps", "More layers for maps that grew lately (Gorodok, Yehorivka, Black Coast, Al Basrah, Manicouagan, Kohat).",
+    "15-rising": ("Rising-Maps", "More layers for maps that are new or grew lately (Oskil River, Gorodok, Yehorivka, Black Coast, Al Basrah, Manicouagan, Kohat).",
                   "Servers that want the reworked maps more often."),
     "16-discovery": ("Discovery", "The less played half of the maps with all their layers, popular maps with one layer.",
                      "Servers that want to bring back forgotten maps."),
@@ -38,9 +41,9 @@ INFO = {
                  "Comparison, or going back to default."),
 }
 FAMILY = {
-    "10-cycle-variety-": ("Variety-{n}-Weeks", "The 9 most played maps are spread over {n} weeks, small maps every week.",
+    "10-cycle-variety-": ("Variety-{n}-Weeks", "The 10 most played maps are spread over {n} weeks, small maps every week.",
                           "Weekly rotation with less repeat of the big maps."),
-    "11-cycle-favorites-": ("Favorites-{n}-Weeks", "The 9 most played maps every week, small maps spread over {n} weeks.",
+    "11-cycle-favorites-": ("Favorites-{n}-Weeks", "The 10 most played maps every week, small maps spread over {n} weeks.",
                             "Servers that never want to drop a popular map."),
     "12-cycle-low-variety-": ("Low-Variety-{n}-Weeks", "Only 8 maps per week, Narva, Mutaha and Fallujah always in.",
                               "Test only. Shows what a too small pool does."),
@@ -145,7 +148,8 @@ def notes(pools, res):
     by_key = {p.key: p for p in pools}
     base = res["00-today"]
     url = f"{REPO}/releases/download/{VERSION}/"
-    out = ["Vote pool configs for Squad servers. Pick one zip, download it, and follow `HOW-TO-INSTALL.txt` inside. "
+    out = [NEWS, "",
+           "Vote pool configs for Squad servers. Pick one zip, download it, and follow `HOW-TO-INSTALL.txt` inside. "
            "Every zip has the cfg files, the VoteConfig lines and the install steps.", "",
            f"**Big 3** = Narva, Mutaha, Fallujah. On a default vote server they are {base['top3']:.0f}% of all rounds, "
            f"and after one of them, another one comes back within 3 rounds {base['top3_in3']:.0f}% of the time. "

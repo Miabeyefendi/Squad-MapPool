@@ -19,39 +19,39 @@ The zips only hold text files (cfg and txt). They are made by `python src/main.p
 
 | File | SHA-256 |
 |---|---|
-| `All-Maps-Best.zip` | `f24a00d7d4acb19762d52ec9642d37212d6d2fd2bf0fbae4a73997220126c7e2` |
-| `All-Pools.zip` | `fde9b05b5b0a357c1f9e16766bb7f5bd368517c1cb416bcc76e178f60021da06` |
-| `Big-Maps.zip` | `75fdcf6667cfe26a615cee4053703c1e04d41ea51ede6bffbb75cf041fec6d4b` |
-| `Biome-Balanced.zip` | `aff37ccdc7e84a1c6fead212f03b044defc3d85db6e7c10320402f5a3a4cb848` |
-| `Default-All-Layers.zip` | `0046ad9e3f81172cd269856b7bf0f6877f953d79c31aef61faf13a9064da5b1d` |
-| `Discovery.zip` | `6f889dd282c57adfd295898148ace3967d9d6d66a96923c25b9ba32773d26b1a` |
-| `Favorites-2-Weeks.zip` | `aab88d32358e4a94d41bfbccbaa519491f2ee7885271a0e43166ce66413b33c7` |
-| `Favorites-3-Weeks.zip` | `e9006cec5ab7bd3f6da2bd6c6d24272b8f5e763ab52d0fa9e5becd916bb4befb` |
-| `Favorites-4-Weeks.zip` | `32d57759a1df7d25bb95a4574abe693eecb71837704b8e15706b0e43ffc41784` |
-| `Favorites-5-Weeks.zip` | `b597ee1c6423fe39584d3b061c980b24c244319271a790fc40311bf6ca60f583` |
-| `Favorites-6-Weeks.zip` | `28bef820fadc8b9cda35f478d4a01ee0e4b6b7a7de96d92f492d49cb9f7b4a39` |
-| `Favorites-7-Weeks.zip` | `fd2b966185b4c9a18d1d2f3d7aaa58eaba6850690c8ccc4428436a188d063d74` |
-| `Low-Variety-2-Weeks.zip` | `37edf2f691af14ee8a3033611f7653a44c3d9abd8e938813eb029f104318ca23` |
-| `Low-Variety-3-Weeks.zip` | `a4635a190a88d268e0a71ebe375ea1041a61890153b5fb66d42e4e674817cfb8` |
-| `Low-Variety-4-Weeks.zip` | `c6cd10fdcb520877a0f9cea30569ef2a20ee26334e2fef8577cf11157e6dd791` |
-| `Low-Variety-5-Weeks.zip` | `55b7e9d059cf7f2229d8d099f605bf6e7bef135553c1b94429fad62642c72d15` |
-| `Low-Variety-6-Weeks.zip` | `9f321194ad8234afbdad324be03dbcd0db24dcf14485729c7511d15418c3729f` |
-| `Low-Variety-7-Weeks.zip` | `0d7ac6b3bf930f25349ab4fb57d8529c6145ce1451a9005a8f09ddcaa40eb38d` |
-| `Medium-Maps.zip` | `c68f15879b913a79d77229ef001ed77227b6893883c9903121b8783a03c8a43e` |
-| `Only-Invasion.zip` | `8c325a779d789e54c1168f1154417daee7bf18e6079daf0c9d82485236d9a1e9` |
-| `Only-RAAS.zip` | `16aa48d1b778d126b14697f5e72dedfca25c7cd504cc7618de4973801025aa2d` |
-| `Recommended-Day-Evening.zip` | `620a76aa3661ab012752529c5896155d8c9590937adaaaae33c6e5505e5910c9` |
-| `Rising-Maps.zip` | `5a493a3122eda5090d8cac83fb9c518cba02b8430c8f015d1d8dc11314d4db54` |
-| `Seed-Low-Players.zip` | `4d95062801221562455b023f0cf2b06e5668bced0ff1cc977818ebe9f6c22fa8` |
-| `Small-Maps.zip` | `538f1963f6e7e3e049cdcb974e60f7491bde5ff9e3402b06622b314ae241f34a` |
-| `Variety-2-Weeks.zip` | `db023748d95e7d22024f834a2278e765a4c08ce9029e2ad2f75ff7db714b9653` |
-| `Variety-3-Weeks.zip` | `60440380a61897095deebb85f20c053f230e81f270e9deefff967bb2c26ba36b` |
-| `Variety-4-Weeks.zip` | `f34ab865b9c4c051cbcd08674d72800859edbc70d7983dc01ec0ed47e53f9a4e` |
-| `Variety-5-Weeks.zip` | `7e458d1042d7e563bed29bbec760096de63ef460d7ec73cf8e885fc4795be314` |
-| `Variety-6-Weeks.zip` | `44ea2566008af50af1fa411087a3c66f1a483e8ae454169a15e407754a32f12d` |
-| `Variety-7-Weeks.zip` | `a70777515b67f9c48762abc33230e3ddfe3f28468e46141dfc5654bc4b656eb9` |
-| `Weekly-4-Weeks.zip` | `5962f34d37f15aec1ef7f84cef07f3bd7309ddc2dfc80cb93bb4531323d18296` |
-| `Weekly-5-Weeks.zip` | `28a06b84bb41089bb75e3af028d5665612ad4135d4d8207eca2d668081fa36cc` |
+| `All-Maps-Best.zip` | `80a081a9ef38b5e34709f97ac53fe3c800dd051b8d40980ceb7437179e0aec7f` |
+| `All-Pools.zip` | `17d300e06350e485c062e312101aea71fcb413858cafe770f278956daa240f60` |
+| `Big-Maps.zip` | `ef4bc2666eedaefc4890526c01e1e38a57a6a1eecf590f1f695c9476ea530cd1` |
+| `Biome-Balanced.zip` | `c86256b40411a56c145e7ee44d346b1770f59f3597a3eb562c0c07482d6d135d` |
+| `Default-All-Layers.zip` | `2753a341f4b83df32534cb5af27d1e283d6447888e80ba297dc74cac522a6b3d` |
+| `Discovery.zip` | `c7f32aece862e7bca6b9b5e1de69ee112211f941fb7260ea0568fed3a9ecbe23` |
+| `Favorites-2-Weeks.zip` | `a5ca029b918ef8e57bea368ba48c773d79277c32d8f0d0cd342066d15b3e4fca` |
+| `Favorites-3-Weeks.zip` | `010fd5fb694d1df35986122ba56752dcb8d28ced2e790218439964e3412278d6` |
+| `Favorites-4-Weeks.zip` | `6cf1b32ebe6ebbe9e979db9e2eff5ef1aa480c4c1f90a67b43c0811285c09510` |
+| `Favorites-5-Weeks.zip` | `488fed2ad9a6e450e14830f28401b420956d610a9f67ca50d4fd9b821ddf3cec` |
+| `Favorites-6-Weeks.zip` | `89e0ee5ccd8ed9b762da99e5c50726068ca34e5ac1828970e61a45f827cd160a` |
+| `Favorites-7-Weeks.zip` | `8992687eaf481f48fb865d566efca43129c7526551690a0793931552c7ea6a4f` |
+| `Low-Variety-2-Weeks.zip` | `111bf437286d1baf419d5463c52fcafd0748c655d0de48839ec12617bb695ae5` |
+| `Low-Variety-3-Weeks.zip` | `1a57262bbc154135d8a31eb1209124be4ea76e001719e3b27c88e7bfac73e7b3` |
+| `Low-Variety-4-Weeks.zip` | `848dc7caff9fb35e5743e3ff28f94a8a0c8ea998c91ea803680cce45f21d13d8` |
+| `Low-Variety-5-Weeks.zip` | `4ebbd2e51db4e46a618ff79f4d749c4a299c0eb79f99c032825dcdccd5490eb3` |
+| `Low-Variety-6-Weeks.zip` | `d39edf427f52af9682fd48a2d63291c1919c9c0d9e5723f19ec007717004c6a6` |
+| `Low-Variety-7-Weeks.zip` | `be74dd36a28e829222b89607ec5cf67c956da324fa37155a36f7721bbfda1fd0` |
+| `Medium-Maps.zip` | `b8848bf7741fe973ea7da00ace36842b78a13adc893e50d2e61848888203dcba` |
+| `Only-Invasion.zip` | `cfacfa3a9997871320ea98b16960d8007a780898ee137ea499e87afa1f9d9ec9` |
+| `Only-RAAS.zip` | `ffe6cacb614ffd38a907f1318041e2b697d6652e730548c96ba7d8d977d12437` |
+| `Recommended-Day-Evening.zip` | `aaa1af503f114a9409959db7699a34815bf2dd861ad1dbc2de758fff0da6b988` |
+| `Rising-Maps.zip` | `0d67491f8793bfa0da45b717ba278ee003b5af0ddf6d6bb1604d3ca33896af0f` |
+| `Seed-Low-Players.zip` | `6d06727e99e2aa42dc77282c5c68d7cc411dbc730e285e3eaf16723cac915a1c` |
+| `Small-Maps.zip` | `1cbcf6aca2d3ae0f4d43ada84cccf83d0f25c241ee9cc4341255a6bf717565e5` |
+| `Variety-2-Weeks.zip` | `d85072304a73165bbb68cc840962e97b1e58f77025263d7f849caec1a103f7bd` |
+| `Variety-3-Weeks.zip` | `ee958e43ab7db903b857f78fd0976940fd6a30014ad95ec950497f30f0a6af81` |
+| `Variety-4-Weeks.zip` | `67414d4e1e3ee7f29ffde82165b9ef4e3ec6995041b507343cc341d05b676c59` |
+| `Variety-5-Weeks.zip` | `770828abdfc7d4323b2bd75e883aa26ba12ca7a6daaa8bc0ca876b14ac22119c` |
+| `Variety-6-Weeks.zip` | `b9b80aaa102c48675ba2addf5b3f58e9515b035372244b21c305b36ff0593a7b` |
+| `Variety-7-Weeks.zip` | `68afb4b3eb0606f4ebe44aab81c808ff3c819d23d6b058b1895dbcf201c88db3` |
+| `Weekly-4-Weeks.zip` | `c3e084749c52489ed22702191e6c0bd0e9ab891e046d224486b094634d28fc57` |
+| `Weekly-5-Weeks.zip` | `84c672932e85f61884594654c61bceefd99fad9927e13b515f16a9be60f27c0c` |
 
 </details>
 <!-- END:download -->
@@ -72,42 +72,42 @@ Every pool keeps the reroll (`CanRegenerateLayerList=true`) and has no AAS layer
 **Big 3** means Narva, Mutaha and Fallujah. **Big 3 in 3 rounds**: after a big 3 round, how often another big 3 map comes back within the next 3 rounds. **Rules relaxed**: how often the vote screen could not be filled with the MapSkip and biome rules, so the model had to ignore a rule for one slot.
 
 <!-- BEGIN:pools -->
-Check of the model: the "today" pool gives a big 3 share of 32% and a top 5 share of 55%. Real servers in window B: 32% and 50% (of the 23 maps).
+Check of the model: the "today" pool gives a big 3 share of 28% and a top 5 share of 49%. Real servers from 2026-12-11 to 2026-12-25: 29% and 46% (of the 24 maps).
 
 | Pool | Layers | Vote | Big 3 share | Big 3 next round | Big 3 in 3 rounds | Maps / day | Maps / week | RAAS | Rules relaxed |
 |---|---|---|---|---|---|---|---|---|---|
-| [Today (model of a default vote server)](src/configs/pools/00-today) | 75 | 4R+2I, skip 1 | 32% | 24% | 68% | 8.2 | 16.1 | 78% | 0% |
-| [Weekly plan, 4 weeks](src/configs/pools/01-weekly-plan-4w) | 38-40 | 5R+1I, skip 8 | 8% | 0% | 1% | 10.9 | 18.2 | 84% | 1% |
-| [Weekly plan, 5 weeks](src/configs/pools/02-weekly-plan-5w) | 38 | 5R+1I, skip 8 | 6% | 0% | 2% | 10.9 | 18.1 | 84% | 1% |
-| [Day / evening pool](src/configs/pools/03-day-night) | 40-42 | 5R+1I, skip 3, biome | 18% | 5% | 34% | 9.5 | 18.9 | 85% | 2% |
-| [All maps, best version](src/configs/pools/04-all-best) | 44 | 5R+1I, skip 3, biome | 35% | 29% | 68% | 8.9 | 17.6 | 89% | 0% |
-| [RAAS only, best version](src/configs/pools/05-raas-best) | 23 | 6R+0I, skip 3, biome | 35% | 29% | 69% | 8.9 | 17.8 | 100% | 0% |
-| [Invasion only, best version](src/configs/pools/06-invasion-best) | 21 | 0R+6I, skip 3, biome | 36% | 30% | 70% | 8.8 | 16.8 | 0% | 0% |
-| [Large and massive maps](src/configs/pools/07-size-large) | 33 | 5R+1I, skip 3, biome | 0% | 0% | 0% | 8.2 | 12.9 | 87% | 51% |
+| [Today (model of a default vote server)](src/configs/pools/00-today) | 79 | 4R+2I, skip 1 | 28% | 21% | 63% | 8.4 | 16.7 | 78% | 0% |
+| [Weekly plan, 4 weeks](src/configs/pools/01-weekly-plan-4w) | 40-42 | 5R+1I, skip 8 | 7% | 0% | 1% | 10.9 | 18.7 | 83% | 0% |
+| [Weekly plan, 5 weeks](src/configs/pools/02-weekly-plan-5w) | 40 | 5R+1I, skip 8 | 6% | 0% | 1% | 10.9 | 18.6 | 83% | 0% |
+| [Day / evening pool](src/configs/pools/03-day-night) | 42-44 | 5R+1I, skip 3, biome | 17% | 5% | 34% | 9.6 | 19.4 | 84% | 2% |
+| [All maps, best version](src/configs/pools/04-all-best) | 46 | 5R+1I, skip 3, biome | 33% | 25% | 65% | 9.1 | 18.5 | 89% | 0% |
+| [RAAS only, best version](src/configs/pools/05-raas-best) | 24 | 6R+0I, skip 3, biome | 33% | 26% | 65% | 9.1 | 18.6 | 100% | 0% |
+| [Invasion only, best version](src/configs/pools/06-invasion-best) | 22 | 0R+6I, skip 3, biome | 34% | 26% | 67% | 8.9 | 17.3 | 0% | 0% |
+| [Large and massive maps](src/configs/pools/07-size-large) | 35 | 5R+1I, skip 3, biome | 0% | 0% | 0% | 8.5 | 13.6 | 86% | 52% |
 | [Medium maps](src/configs/pools/08-size-medium) | 11 | 3R+1I, skip 1 | 97% | 97% | 100% | 3.3 | 3.9 | 80% | 100% |
 | [Small maps](src/configs/pools/09-size-small) | 9 | 3R+1I, skip 1 | 0% | 0% | 0% | 4.8 | 5.0 | 84% | 5% |
-| [Variety cycle, 2 weeks](src/configs/pools/10-cycle-variety-2w) | 34-36 | 5R+1I, skip 3, biome | 18% | 1% | 30% | 8.3 | 15.6 | 82% | 9% |
-| [Variety cycle, 3 weeks](src/configs/pools/10-cycle-variety-3w) | 31-32 | 5R+1I, skip 3, biome | 18% | 0% | 2% | 7.9 | 15.1 | 82% | 9% |
-| [Variety cycle, 4 weeks](src/configs/pools/10-cycle-variety-4w) | 28-32 | 5R+1I, skip 3, biome | 13% | 0% | 1% | 8.0 | 14.9 | 82% | 26% |
-| [Variety cycle, 5 weeks](src/configs/pools/10-cycle-variety-5w) | 26-29 | 5R+1I, skip 3, biome | 11% | 0% | 1% | 8.0 | 14.7 | 83% | 19% |
-| [Variety cycle, 6 weeks](src/configs/pools/10-cycle-variety-6w) | 26-30 | 5R+1I, skip 3, biome | 10% | 0% | 2% | 8.1 | 14.6 | 83% | 34% |
-| [Variety cycle, 7 weeks](src/configs/pools/10-cycle-variety-7w) | 26-30 | 5R+1I, skip 3, biome | 9% | 1% | 2% | 8.1 | 14.5 | 83% | 34% |
-| [Favorites cycle, 2 weeks](src/configs/pools/11-cycle-favorites-2w) | 32-36 | 5R+1I, skip 3, biome | 36% | 29% | 70% | 8.4 | 13.5 | 86% | 6% |
-| [Favorites cycle, 3 weeks](src/configs/pools/11-cycle-favorites-3w) | 28-33 | 5R+1I, skip 3, biome | 38% | 30% | 72% | 8.2 | 12.2 | 87% | 24% |
-| [Favorites cycle, 4 weeks](src/configs/pools/11-cycle-favorites-4w) | 27-30 | 5R+1I, skip 3, biome | 38% | 30% | 72% | 8.2 | 11.5 | 88% | 47% |
-| [Favorites cycle, 5 weeks](src/configs/pools/11-cycle-favorites-5w) | 25-28 | 5R+1I, skip 3, biome | 38% | 30% | 73% | 8.1 | 10.9 | 88% | 63% |
-| [Favorites cycle, 6 weeks](src/configs/pools/11-cycle-favorites-6w) | 24-28 | 5R+1I, skip 3, biome | 38% | 30% | 73% | 8.1 | 10.6 | 88% | 71% |
-| [Favorites cycle, 7 weeks](src/configs/pools/11-cycle-favorites-7w) | 24-26 | 5R+1I, skip 3, biome | 38% | 30% | 73% | 8.0 | 10.4 | 89% | 75% |
-| [Low variety cycle, 2 weeks](src/configs/pools/12-cycle-low-variety-2w) | 18-19 | 5R+1I, skip 3, biome | 53% | 49% | 90% | 6.5 | 8.0 | 89% | 99% |
-| [Low variety cycle, 3 weeks](src/configs/pools/12-cycle-low-variety-3w) | 16-19 | 5R+1I, skip 3, biome | 61% | 61% | 94% | 6.1 | 8.0 | 86% | 99% |
-| [Low variety cycle, 4 weeks](src/configs/pools/12-cycle-low-variety-4w) | 11-19 | 5R+1I, skip 3, biome | 67% | 68% | 96% | 5.7 | 7.9 | 77% | 99% |
-| [Low variety cycle, 5 weeks](src/configs/pools/12-cycle-low-variety-5w) | 11-19 | 5R+1I, skip 3, biome | 62% | 63% | 94% | 6.0 | 7.9 | 80% | 100% |
-| [Low variety cycle, 6 weeks](src/configs/pools/12-cycle-low-variety-6w) | 11-19 | 5R+1I, skip 3, biome | 62% | 62% | 94% | 6.0 | 7.9 | 81% | 99% |
-| [Low variety cycle, 7 weeks](src/configs/pools/12-cycle-low-variety-7w) | 11-19 | 5R+1I, skip 3, biome | 64% | 65% | 95% | 5.9 | 7.9 | 81% | 99% |
+| [Variety cycle, 2 weeks](src/configs/pools/10-cycle-variety-2w) | 36 | 5R+1I, skip 3, biome | 20% | 1% | 37% | 8.2 | 15.5 | 82% | 6% |
+| [Variety cycle, 3 weeks](src/configs/pools/10-cycle-variety-3w) | 31-34 | 5R+1I, skip 3, biome | 16% | 0% | 2% | 8.0 | 15.0 | 81% | 11% |
+| [Variety cycle, 4 weeks](src/configs/pools/10-cycle-variety-4w) | 28-32 | 5R+1I, skip 3, biome | 14% | 0% | 1% | 7.9 | 14.8 | 82% | 14% |
+| [Variety cycle, 5 weeks](src/configs/pools/10-cycle-variety-5w) | 28-29 | 5R+1I, skip 3, biome | 11% | 0% | 1% | 8.0 | 14.7 | 82% | 26% |
+| [Variety cycle, 6 weeks](src/configs/pools/10-cycle-variety-6w) | 26-29 | 5R+1I, skip 3, biome | 10% | 0% | 2% | 8.1 | 14.6 | 83% | 28% |
+| [Variety cycle, 7 weeks](src/configs/pools/10-cycle-variety-7w) | 26-30 | 5R+1I, skip 3, biome | 9% | 0% | 2% | 8.1 | 14.5 | 82% | 33% |
+| [Favorites cycle, 2 weeks](src/configs/pools/11-cycle-favorites-2w) | 34-38 | 5R+1I, skip 3, biome | 35% | 26% | 67% | 8.6 | 14.3 | 86% | 6% |
+| [Favorites cycle, 3 weeks](src/configs/pools/11-cycle-favorites-3w) | 30-35 | 5R+1I, skip 3, biome | 36% | 26% | 68% | 8.4 | 12.9 | 87% | 24% |
+| [Favorites cycle, 4 weeks](src/configs/pools/11-cycle-favorites-4w) | 29-32 | 5R+1I, skip 3, biome | 36% | 26% | 70% | 8.5 | 12.3 | 88% | 35% |
+| [Favorites cycle, 5 weeks](src/configs/pools/11-cycle-favorites-5w) | 27-30 | 5R+1I, skip 3, biome | 36% | 27% | 69% | 8.4 | 11.9 | 88% | 52% |
+| [Favorites cycle, 6 weeks](src/configs/pools/11-cycle-favorites-6w) | 26-30 | 5R+1I, skip 3, biome | 35% | 25% | 69% | 8.4 | 11.5 | 88% | 57% |
+| [Favorites cycle, 7 weeks](src/configs/pools/11-cycle-favorites-7w) | 26-28 | 5R+1I, skip 3, biome | 35% | 26% | 69% | 8.4 | 11.4 | 89% | 60% |
+| [Low variety cycle, 2 weeks](src/configs/pools/12-cycle-low-variety-2w) | 18-20 | 5R+1I, skip 3, biome | 49% | 45% | 87% | 6.6 | 8.0 | 90% | 99% |
+| [Low variety cycle, 3 weeks](src/configs/pools/12-cycle-low-variety-3w) | 15-20 | 5R+1I, skip 3, biome | 58% | 57% | 92% | 6.3 | 8.0 | 86% | 99% |
+| [Low variety cycle, 4 weeks](src/configs/pools/12-cycle-low-variety-4w) | 12-20 | 5R+1I, skip 3, biome | 65% | 66% | 95% | 5.8 | 7.9 | 82% | 99% |
+| [Low variety cycle, 5 weeks](src/configs/pools/12-cycle-low-variety-5w) | 12-20 | 5R+1I, skip 3, biome | 61% | 62% | 93% | 6.0 | 7.8 | 83% | 99% |
+| [Low variety cycle, 6 weeks](src/configs/pools/12-cycle-low-variety-6w) | 12-21 | 5R+1I, skip 3, biome | 59% | 59% | 93% | 6.1 | 7.9 | 85% | 99% |
+| [Low variety cycle, 7 weeks](src/configs/pools/12-cycle-low-variety-7w) | 12-21 | 5R+1I, skip 3, biome | 61% | 61% | 94% | 6.0 | 7.9 | 84% | 99% |
 | [Seed pool (low player count)](src/configs/pools/13-seed-low-players) | 7 | 4R+0I, skip 2 | 0% | 0% | 0% | 6.3 | 7.0 | 100% | 0% |
-| [Biome balanced](src/configs/pools/14-biome-balanced) | 40 | 5R+1I, skip 3, biome | 36% | 29% | 71% | 8.7 | 17.2 | 91% | 23% |
-| [Rising and reworked maps](src/configs/pools/15-rising) | 44 | 5R+1I, skip 3, biome | 29% | 22% | 57% | 8.9 | 17.3 | 86% | 13% |
-| [Discovery](src/configs/pools/16-discovery) | 41 | 5R+1I, skip 3, biome | 34% | 28% | 67% | 9.1 | 18.1 | 97% | 0% |
+| [Biome balanced](src/configs/pools/14-biome-balanced) | 41 | 5R+1I, skip 3, biome | 35% | 25% | 68% | 8.9 | 17.6 | 92% | 22% |
+| [Rising and reworked maps](src/configs/pools/15-rising) | 48 | 5R+1I, skip 3, biome | 28% | 19% | 54% | 9.0 | 17.7 | 86% | 12% |
+| [Discovery](src/configs/pools/16-discovery) | 42 | 5R+1I, skip 3, biome | 33% | 25% | 64% | 9.2 | 19.0 | 98% | 0% |
 
 - **Today (model of a default vote server)** (`00-today`): All RAAS and Invasion layers, 4 RAAS + 2 Invasion, MapSkipRounds=1, no biome rule. Used as the baseline in every chart.
 - **Weekly plan, 4 weeks** (`01-weekly-plan-4w`): One big map per week (Gorodok and Yehorivka share week 4). All other maps every week.
@@ -116,12 +116,12 @@ Check of the model: the "today" pool gives a big 3 share of 32% and a top 5 shar
 - **All maps, best version** (`04-all-best`): Every map once: its most played RAAS and its most played Invasion layer.
 - **RAAS only, best version** (`05-raas-best`): Most played RAAS layer of every map. No Invasion.
 - **Invasion only, best version** (`06-invasion-best`): Most played Invasion layer of every map that has Invasion.
-- **Large and massive maps** (`07-size-large`): Maps of 4 km and more: Gorodok, BlackCoast, AlBasrah, Manicouagan, GooseBay, Harju, Tallil, Chora, Kohat, Sanxian, Kamdesh, Lashkar, Yehorivka, Skorpo.
+- **Large and massive maps** (`07-size-large`): Maps of 4 km and more: Gorodok, BlackCoast, AlBasrah, Manicouagan, GooseBay, Harju, Tallil, Chora, Kohat, Sanxian, Kamdesh, Lashkar, Yehorivka, OskilRiver, Skorpo.
 - **Medium maps** (`08-size-medium`): Only Narva, Mutaha, Fallujah, Anvil. 4 maps can not fill 6 options with different maps, so 4 options and UniqueMap=false.
 - **Small maps** (`09-size-small`): Only Kokan, Mestia, Sumari, FoolsRoad, Logar. 4 options.
 - **Seed pool (low player count)** (`13-seed-low-players`): Small and fast RAAS maps for LayerVotingLowPlayers.cfg, used while the server fills up.
 - **Biome balanced** (`14-biome-balanced`): Forest maps get 1 layer, desert maps get all RAAS + best Invasion, Goose Bay (snow) gets all its layers. Desert and forest end up close to half and half.
-- **Rising and reworked maps** (`15-rising`): Maps outside the big 3 that grew in the last 3 months (Gorodok, Yehorivka, BlackCoast, AlBasrah, Manicouagan, Kohat) with all their RAAS and Invasion layers. Other maps with only their best RAAS.
+- **Rising and reworked maps** (`15-rising`): Maps outside the big 3 that are new or grew in the last 3 months (Gorodok, Yehorivka, OskilRiver, BlackCoast, AlBasrah, Manicouagan, Kohat) with all their RAAS and Invasion layers. Other maps with only their best RAAS.
 - **Discovery** (`16-discovery`): The less played half of the maps with all their layers. The popular half with only one RAAS layer each, so they still show up.
 <!-- END:pools -->
 
@@ -133,15 +133,15 @@ Check of the model: the "today" pool gives a big 3 share of 32% and a top 5 shar
 <img src="design/charts/cycle-maps-week.svg" width="49%" alt="Cycle length vs maps per week">
 </p>
 
-- **Variety cycle**: the 9 most played maps are dealt to the weeks, so two big 3 maps are only in the same week when there are 2 weeks. From 3 weeks on the big 3 repeat is almost gone.
-- **Favorites cycle**: the 9 most played maps stay in every week and only the smaller maps rotate. The big 3 share goes up, not down. Rotating the small maps does not help.
+- **Variety cycle**: the 10 most played maps are dealt to the weeks, so two big 3 maps are only in the same week when there are 2 weeks. From 3 weeks on the big 3 repeat is almost gone.
+- **Favorites cycle**: the 10 most played maps stay in every week and only the smaller maps rotate. The big 3 share goes up, not down. Rotating the small maps does not help.
 - **Low variety cycle**: 8 maps per week with the big 3 always in. This is what happens when a pool gets too small: the big 3 take more than half of all rounds.
 
 ### What the model shows
 
 - The share of the big 3 only goes down when they are **not on the same vote screen**. As long as one of them is on the screen it wins most of the time, so adding more small maps or more layers of small maps (Discovery, Biome balanced) changes very little.
 - Splitting the big maps over time (weekly plans, day / evening) is the only thing that breaks the "Narva, Mutaha, Narva, Mutaha" pattern.
-- `MapBiomeSkipRounds=1` has a side effect: Goose Bay is the only snow map, so it is allowed after every round and gets played more. In the day / evening pool it becomes the most played map (about 13%). If this is a problem, use `MapBiomeSkipRounds=0` and a higher `MapSkipRounds`.
+- `MapBiomeSkipRounds=1` has a side effect: Goose Bay is the only snow map, so it is allowed after every round and gets played more. In the day / evening pool it becomes the most played map (about 12%). If this is a problem, use `MapBiomeSkipRounds=0` and a higher `MapSkipRounds`.
 - With only 4 or 5 maps (medium and small size pools) the screen can not be filled with different maps. These pools only make sense as a seed or event pool.
 
 ## Data
@@ -193,6 +193,8 @@ Source: MySquadStats API, vanilla servers. Window A: 2026-05-21 to 2026-08-20 (3
 | 22 | Lashkar | 218 | 0.9% | -6% | 4.3 km (large) | Desert |
 | 23 | Logar | 201 | 0.8% | -14% | 1.8 km (small) | Desert |
 
+**New map:** OskilRiver, 6.3 km, Forest. 2026-12-11 to 2026-12-25: 316 of 3,367 matches (9.4%). Layers: RAAS v2 (81), RAAS v1 (70), Invasion v2 (59), Invasion v1 (49).
+
 **Layer versions per map** (matches in window B, most played first)
 
 | Map | RAAS | Invasion | Best Invasion |
@@ -232,7 +234,7 @@ The raw numbers are in [`src/assets/mysquadstats.json`](src/assets/mysquadstats.
 It is a model, not the game code. For every round:
 
 1. Build a vote screen. Every slot has a fixed mode (`GameModeChoices`), and the layer is drawn with equal chance from the layers that pass the rules: map not on the screen yet (`UniqueMap`), map not played in the last `MapSkipRounds`, biome not played in the last `MapBiomeSkipRounds`. If nothing passes, the rules are relaxed in this order: biome, map skip, unique map.
-2. Reroll: if no top 5 map is on the screen, players reroll with a 60% chance. One new screen.
+2. Reroll: if no top 5 map and no Oskil River is on the screen, players reroll with a 60% chance. One new screen.
 3. Players vote. A layer wins with
 
    ```
@@ -240,7 +242,7 @@ It is a model, not the game code. For every round:
    w(layer) = share(map) ^ 1.4        (x 0.5 for Invasion)
    ```
 
-   `share` is the map's share of matches in window B. The power 1.4 and the 0.5 were tuned so that the "today" pool gives the real big 3 and top 5 share (see the check line above the results table).
+   `share` is the map's share of matches in window B. Oskil River came out after window B, so its share is taken from 2026-12-11 to 2026-12-25. The power 1.4 and the 0.5 were tuned so that the "today" pool gives the real big 3 and top 5 share (see the check line above the results table).
 
 Each pool runs 25,200 rounds (300 weeks, 12 rounds a day). Day / evening switches pool every 6 rounds.
 

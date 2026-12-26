@@ -35,26 +35,26 @@ svg{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--grid:#e4e3df;--base:#a3a29c;
 <text x="266.0" y="256.0" class="t2" font-size="11" font-weight="400" text-anchor="middle">5 wk</text>
 <text x="338.0" y="256.0" class="t2" font-size="11" font-weight="400" text-anchor="middle">6 wk</text>
 <text x="410.0" y="256.0" class="t2" font-size="11" font-weight="400" text-anchor="middle">7 wk</text>
-<path d="M50.0,212.6 L122.0,213.5 L194.0,220.3 L266.0,222.8 L338.0,225.2 L410.0,227.1" class="l1" fill="none" stroke-width="2"/>
-<circle cx="50.0" cy="212.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 2 wk: 18.2</title></circle>
-<circle cx="122.0" cy="213.5" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 3 wk: 17.7</title></circle>
-<circle cx="194.0" cy="220.3" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 4 wk: 13.1</title></circle>
-<circle cx="266.0" cy="222.8" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 5 wk: 11.5</title></circle>
-<circle cx="338.0" cy="225.2" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 6 wk: 9.9</title></circle>
-<circle cx="410.0" cy="227.1" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 7 wk: 8.6</title></circle>
-<path d="M50.0,185.5 L122.0,183.0 L194.0,183.3 L266.0,183.4 L338.0,183.0 L410.0,182.8" class="l2" fill="none" stroke-width="2"/>
-<circle cx="50.0" cy="185.5" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 2 wk: 36.3</title></circle>
-<circle cx="122.0" cy="183.0" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 3 wk: 38.0</title></circle>
-<circle cx="194.0" cy="183.3" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 4 wk: 37.8</title></circle>
-<circle cx="266.0" cy="183.4" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 5 wk: 37.8</title></circle>
-<circle cx="338.0" cy="183.0" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 6 wk: 38.0</title></circle>
-<circle cx="410.0" cy="182.8" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 7 wk: 38.1</title></circle>
-<path d="M50.0,160.8 L122.0,148.3 L194.0,139.6 L266.0,146.9 L338.0,146.9 L410.0,143.5" class="l3" fill="none" stroke-width="2"/>
-<circle cx="50.0" cy="160.8" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 2 wk: 52.8</title></circle>
-<circle cx="122.0" cy="148.3" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 3 wk: 61.2</title></circle>
-<circle cx="194.0" cy="139.6" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 4 wk: 66.9</title></circle>
-<circle cx="266.0" cy="146.9" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 5 wk: 62.0</title></circle>
-<circle cx="338.0" cy="146.9" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 6 wk: 62.1</title></circle>
-<circle cx="410.0" cy="143.5" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 7 wk: 64.3</title></circle>
-<path d="M50.0,192.7 L122.0,192.7 L194.0,192.7 L266.0,192.7 L338.0,192.7 L410.0,192.7" class="lb" fill="none" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M50.0,210.7 L122.0,215.9 L194.0,219.6 L266.0,223.5 L338.0,225.6 L410.0,227.2" class="l1" fill="none" stroke-width="2"/>
+<circle cx="50.0" cy="210.7" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 2 wk: 19.5</title></circle>
+<circle cx="122.0" cy="215.9" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 3 wk: 16.1</title></circle>
+<circle cx="194.0" cy="219.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 4 wk: 13.6</title></circle>
+<circle cx="266.0" cy="223.5" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 5 wk: 11.0</title></circle>
+<circle cx="338.0" cy="225.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 6 wk: 9.6</title></circle>
+<circle cx="410.0" cy="227.2" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 7 wk: 8.5</title></circle>
+<path d="M50.0,188.2 L122.0,186.5 L194.0,186.3 L266.0,186.3 L338.0,187.0 L410.0,186.9" class="l2" fill="none" stroke-width="2"/>
+<circle cx="50.0" cy="188.2" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 2 wk: 34.5</title></circle>
+<circle cx="122.0" cy="186.5" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 3 wk: 35.6</title></circle>
+<circle cx="194.0" cy="186.3" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 4 wk: 35.8</title></circle>
+<circle cx="266.0" cy="186.3" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 5 wk: 35.8</title></circle>
+<circle cx="338.0" cy="187.0" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 6 wk: 35.3</title></circle>
+<circle cx="410.0" cy="186.9" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 7 wk: 35.4</title></circle>
+<path d="M50.0,166.4 L122.0,153.1 L194.0,142.8 L266.0,149.1 L338.0,151.3 L410.0,148.2" class="l3" fill="none" stroke-width="2"/>
+<circle cx="50.0" cy="166.4" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 2 wk: 49.1</title></circle>
+<circle cx="122.0" cy="153.1" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 3 wk: 58.0</title></circle>
+<circle cx="194.0" cy="142.8" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 4 wk: 64.8</title></circle>
+<circle cx="266.0" cy="149.1" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 5 wk: 60.6</title></circle>
+<circle cx="338.0" cy="151.3" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 6 wk: 59.1</title></circle>
+<circle cx="410.0" cy="148.2" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 7 wk: 61.2</title></circle>
+<path d="M50.0,197.4 L122.0,197.4 L194.0,197.4 L266.0,197.4 L338.0,197.4 L410.0,197.4" class="lb" fill="none" stroke-width="2" stroke-dasharray="5 4"/>
 </svg>

@@ -35,26 +35,26 @@ svg{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--grid:#e4e3df;--base:#a3a29c;
 <text x="266.0" y="256.0" class="t2" font-size="11" font-weight="400" text-anchor="middle">5 wk</text>
 <text x="338.0" y="256.0" class="t2" font-size="11" font-weight="400" text-anchor="middle">6 wk</text>
 <text x="410.0" y="256.0" class="t2" font-size="11" font-weight="400" text-anchor="middle">7 wk</text>
-<path d="M50.0,194.6 L122.0,237.3 L194.0,238.1 L266.0,238.2 L338.0,237.6 L410.0,237.6" class="l1" fill="none" stroke-width="2"/>
-<circle cx="50.0" cy="194.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 2 wk: 30.2</title></circle>
-<circle cx="122.0" cy="237.3" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 3 wk: 1.8</title></circle>
-<circle cx="194.0" cy="238.1" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 4 wk: 1.2</title></circle>
-<circle cx="266.0" cy="238.2" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 5 wk: 1.2</title></circle>
+<path d="M50.0,185.1 L122.0,237.5 L194.0,238.6 L266.0,238.3 L338.0,237.6 L410.0,237.4" class="l1" fill="none" stroke-width="2"/>
+<circle cx="50.0" cy="185.1" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 2 wk: 36.6</title></circle>
+<circle cx="122.0" cy="237.5" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 3 wk: 1.7</title></circle>
+<circle cx="194.0" cy="238.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 4 wk: 1.0</title></circle>
+<circle cx="266.0" cy="238.3" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 5 wk: 1.2</title></circle>
 <circle cx="338.0" cy="237.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 6 wk: 1.6</title></circle>
-<circle cx="410.0" cy="237.6" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 7 wk: 1.6</title></circle>
-<path d="M50.0,135.3 L122.0,131.3 L194.0,131.5 L266.0,130.8 L338.0,130.7 L410.0,131.0" class="l2" fill="none" stroke-width="2"/>
-<circle cx="50.0" cy="135.3" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 2 wk: 69.8</title></circle>
-<circle cx="122.0" cy="131.3" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 3 wk: 72.5</title></circle>
-<circle cx="194.0" cy="131.5" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 4 wk: 72.4</title></circle>
-<circle cx="266.0" cy="130.8" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 5 wk: 72.8</title></circle>
-<circle cx="338.0" cy="130.7" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 6 wk: 72.9</title></circle>
-<circle cx="410.0" cy="131.0" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 7 wk: 72.6</title></circle>
-<path d="M50.0,104.8 L122.0,99.0 L194.0,96.6 L266.0,99.0 L338.0,98.6 L410.0,97.3" class="l3" fill="none" stroke-width="2"/>
-<circle cx="50.0" cy="104.8" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 2 wk: 90.2</title></circle>
-<circle cx="122.0" cy="99.0" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 3 wk: 94.0</title></circle>
-<circle cx="194.0" cy="96.6" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 4 wk: 95.6</title></circle>
-<circle cx="266.0" cy="99.0" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 5 wk: 94.0</title></circle>
-<circle cx="338.0" cy="98.6" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 6 wk: 94.3</title></circle>
-<circle cx="410.0" cy="97.3" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 7 wk: 95.2</title></circle>
-<path d="M50.0,138.3 L122.0,138.3 L194.0,138.3 L266.0,138.3 L338.0,138.3 L410.0,138.3" class="lb" fill="none" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="410.0" cy="237.4" r="4" class="s1" stroke="var(--bg)" stroke-width="2"><title>Variety, 7 wk: 1.7</title></circle>
+<path d="M50.0,139.8 L122.0,137.7 L194.0,135.6 L266.0,136.2 L338.0,136.5 L410.0,136.7" class="l2" fill="none" stroke-width="2"/>
+<circle cx="50.0" cy="139.8" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 2 wk: 66.8</title></circle>
+<circle cx="122.0" cy="137.7" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 3 wk: 68.2</title></circle>
+<circle cx="194.0" cy="135.6" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 4 wk: 69.6</title></circle>
+<circle cx="266.0" cy="136.2" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 5 wk: 69.2</title></circle>
+<circle cx="338.0" cy="136.5" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 6 wk: 69.0</title></circle>
+<circle cx="410.0" cy="136.7" r="4" class="s2" stroke="var(--bg)" stroke-width="2"><title>Favorites, 7 wk: 68.8</title></circle>
+<path d="M50.0,109.3 L122.0,101.4 L194.0,97.9 L266.0,100.4 L338.0,101.1 L410.0,99.5" class="l3" fill="none" stroke-width="2"/>
+<circle cx="50.0" cy="109.3" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 2 wk: 87.2</title></circle>
+<circle cx="122.0" cy="101.4" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 3 wk: 92.4</title></circle>
+<circle cx="194.0" cy="97.9" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 4 wk: 94.7</title></circle>
+<circle cx="266.0" cy="100.4" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 5 wk: 93.1</title></circle>
+<circle cx="338.0" cy="101.1" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 6 wk: 92.6</title></circle>
+<circle cx="410.0" cy="99.5" r="4" class="s3" stroke="var(--bg)" stroke-width="2"><title>Low variety, 7 wk: 93.7</title></circle>
+<path d="M50.0,145.6 L122.0,145.6 L194.0,145.6 L266.0,145.6 L338.0,145.6 L410.0,145.6" class="lb" fill="none" stroke-width="2" stroke-dasharray="5 4"/>
 </svg>

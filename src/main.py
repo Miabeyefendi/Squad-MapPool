@@ -15,7 +15,7 @@ from multiprocessing import Pool as Workers
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from core import model  # noqa: E402
-from core.model import MAPS, TOP3, TOP5, SHARE, LAYERS, LAYER_B, STATS, size_class, BIOME  # noqa: E402
+from core.model import MAPS, NEW, TOP3, TOP5, SHARE, LAYERS, LAYER_B, STATS, size_class, BIOME  # noqa: E402
 from core.pools import build, best, trend  # noqa: E402
 from utils import locales, release, svg  # noqa: E402
 
@@ -80,7 +80,7 @@ ABBR = {"Narva": "Na", "Mutaha": "Mu", "Fallujah": "Fa", "Gorodok": "Go", "Yehor
         "BlackCoast": "BC", "AlBasrah": "AB", "Manicouagan": "Mn", "GooseBay": "GB", "Harju": "Ha",
         "Tallil": "Ta", "Skorpo": "Sk", "Chora": "Ch", "Kohat": "Kh", "Anvil": "An", "Kokan": "Kk",
         "Sanxian": "Sx", "Mestia": "Me", "Sumari": "Su", "Kamdesh": "Kd", "FoolsRoad": "FR",
-        "Lashkar": "La", "Logar": "Lo"}
+        "Lashkar": "La", "Logar": "Lo", "OskilRiver": "Os"}
 
 
 def charts(pools, res):
@@ -88,8 +88,9 @@ def charts(pools, res):
     c = os.path.join
     p1, p2 = STATS["periods"]
     svg.hbars(c(CHART_DIR, "map-share.svg"), "Map share, vanilla servers",
-              [(m, SHARE[m], "s1", f"{SHARE[m]:.1f}%  ({trend(m):+.0f}%)") for m in MAPS], "%",
-              note=f"MySquadStats, {p2[0]} to {p2[1]}. In brackets: change against {p1[0]} to {p1[1]}.")
+              [(m, SHARE[m], "s1", f"{SHARE[m]:.1f}%  ({'new' if m in NEW else f'{trend(m):+.0f}%'})") for m in MAPS], "%",
+              note=f"MySquadStats, {p2[0]} to {p2[1]}. In brackets: change against {p1[0]} to {p1[1]}."
+                   + "".join(f" {m}: {v['period'][0]} to {v['period'][1]}." for m, v in NEW.items()))
 
     rows = sorted(((n, b, "s1" if " RAAS " in n else "s2", f"{b:,}") for n, a, b in STATS["layers"]
                    if " AAS " not in n), key=lambda r: -r[1])[:24]
@@ -147,9 +148,13 @@ def data_block():
     parts += ["**Maps** (share of matches on the 23 vanilla maps, change = share B against share A)", "",
               table(["#", "Map", "Matches B", "Share B", "Change", "Size", "Biome"],
                     [(i + 1, m, f"{model.MAP_B[m]:,}", f"{SHARE[m]:.1f}%", f"{trend(m):+.0f}%",
-                      f"{model.KM[m]} km ({size_class(m)})", BIOME[m].title()) for i, m in enumerate(MAPS)]), ""]
+                      f"{model.KM[m]} km ({size_class(m)})", BIOME[m].title()) for i, m in enumerate(x for x in MAPS if x not in NEW)]), ""]
+    for m, v in NEW.items():
+        parts += [f"**New map:** {m}, {model.KM[m]} km, {BIOME[m].title()}. {v['period'][0]} to {v['period'][1]}: "
+                  f"{v['matches']:,} of {v['all']:,} matches ({SHARE[m]:.1f}%). Layers: "
+                  + ", ".join(f"{n} ({c})" for n, c in v["layers"]) + ".", ""]
     rows = []
-    for m in MAPS:
+    for m in (x for x in MAPS if x not in NEW):
         raas = sorted((x for x in LAYERS if LAYERS[x]["map"] == m and LAYERS[x]["mode"] == "RAAS"),
                       key=lambda x: -LAYER_B.get(x, 0))
         inv = best(m, "Invasion")
@@ -160,16 +165,16 @@ def data_block():
                      inv.split("_", 1)[1].replace("_", " ") if inv else "-"))
     parts += ["**Layer versions per map** (matches in window B, most played first)", "",
               table(["Map", "RAAS", "Invasion", "Best Invasion"], rows), ""]
-    up = [m for m in sorted(MAPS, key=trend, reverse=True) if trend(m) > 3]
-    down = [m for m in sorted(MAPS, key=trend) if trend(m) < -3]
+    up = [m for m in sorted(model.MAP_B, key=trend, reverse=True) if trend(m) > 3]
+    down = [m for m in sorted(model.MAP_B, key=trend) if trend(m) < -3]
     parts += [f"**Rising:** {', '.join(f'{m} ({trend(m):+.0f}%)' for m in up)}.  ",
               f"**Falling:** {', '.join(f'{m} ({trend(m):+.0f}%)' for m in down)}."]
     return "\n".join(parts)
 
 
 def pools_block(pools, res):
-    real3 = sum(model.MAP_B[m] for m in TOP3) / sum(model.MAP_B.values()) * 100
-    real5 = sum(model.MAP_B[m] for m in TOP5) / sum(model.MAP_B.values()) * 100
+    now = NEW["OskilRiver"]
+    real3, real5 = now["big3"] / now["all"] * 100, now["top5"] / now["all"] * 100
     t = res["00-today"]
     head = ["Pool", "Layers", "Vote", "Big 3 share", "Big 3 next round", "Big 3 in 3 rounds",
             "Maps / day", "Maps / week", "RAAS", "Rules relaxed"]
@@ -182,8 +187,8 @@ def pools_block(pools, res):
                      f"{r['top3']:.0f}%", f"{r['top3_next']:.0f}%", f"{r['top3_in3']:.0f}%",
                      f"{r['maps_day']:.1f}", f"{r['maps_week']:.1f}", f"{r['raas']:.0f}%", f"{r['relaxed']:.0f}%"))
     check = (f"Check of the model: the \"today\" pool gives a big 3 share of {t['top3']:.0f}% and a top 5 share of "
-             f"{t['top5']:.0f}%. Real servers in window B: {real3:.0f}% and {real5:.0f}% "
-             f"(of the 23 maps).")
+             f"{t['top5']:.0f}%. Real servers from {now['period'][0]} to {now['period'][1]}: {real3:.0f}% and "
+             f"{real5:.0f}% (of the 24 maps).")
     desc = [f"- **{p.title}** (`{p.key}`): {p.note}" for p in pools if not p.key[3:].startswith("cycle")]
     return "\n".join([check, "", table(head, rows), "", *desc])
 

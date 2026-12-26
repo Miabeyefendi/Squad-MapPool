@@ -1,15 +1,16 @@
 """Pool definitions. Every pool is built from the data in src/assets, so the cfg files
 and the simulation always use the same layer lists."""
-from .model import (LAYERS, LAYER_B, MAP_A, MAP_B, MAPS, TOP3, TOP5, BIOME, Settings,
+from .model import (LAYERS, LAYER_B, MAP_A, MAP_B, MAPS, NEW, TOP3, TOP5, BIOME, Settings,
                     size_class, WEEK, DAY)
 
 INF = 10 ** 9
 TOP5_ORDER = MAPS[:5]
-MID4 = MAPS[5:9]
-REST = MAPS[9:]
+MID = MAPS[5:10]
+REST = MAPS[10:]
 
 # Curated layer set for every map that is not in the top 5. Picked by play count in the
 # last 3 months: the RAAS versions people play and the Invasion version people play.
+# OskilRiver: 1 RAAS and 1 Invasion like the top 5, because it is played as much as they are.
 # Anvil: RAAS v2 only. AlBasrah RAAS v3 is never played and stays out.
 CURATED = {
     "AlBasrah": ["AlBasrah_RAAS_v1", "AlBasrah_RAAS_v2", "AlBasrah_Invasion_v1"],
@@ -26,6 +27,7 @@ CURATED = {
     "Logar": ["Logar_RAAS_v1"],
     "Manicouagan": ["Manicouagan_RAAS_v1", "Manicouagan_RAAS_v2", "Manicouagan_Invasion_v1"],
     "Mestia": ["Mestia_RAAS_v1", "Mestia_Invasion_v1"],
+    "OskilRiver": ["OskilRiver_RAAS_v2", "OskilRiver_Invasion_v2"],
     "Sanxian": ["Sanxian_RAAS_v1", "Sanxian_RAAS_v2", "Sanxian_Invasion_v2"],
     "Skorpo": ["Skorpo_RAAS_v1", "Skorpo_Invasion_v1"],
     "Sumari": ["Sumari_RAAS_v1"],
@@ -94,7 +96,7 @@ def single(key, title, layers, settings, group, note="", name="LayerVoting.cfg")
 
 
 def common_pool():
-    return flat(*(CURATED[m] for m in MID4 + REST))
+    return flat(*(CURATED[m] for m in MID + REST))
 
 
 def build():
@@ -157,17 +159,17 @@ def build():
         S(raas=3, invasion=1, map_skip=1, biome_skip=0), "size",
         "Only " + ", ".join(by_size["small"]) + ". 4 options."))
 
-    rotating = TOP5_ORDER + MID4
+    rotating = TOP5_ORDER + MID
     for n in range(2, 8):
         weeks = [flat(*(std(m) for m in g), common_rest()) for g in snake(rotating, n)]
         pools.append(weekly(
             f"10-cycle-variety-{n}w", f"Variety cycle, {n} weeks", weeks, S(), "cycle-variety",
-            f"The 9 most played maps are dealt to {n} weeks, the other 14 maps are in every week."))
+            f"The 10 most played maps are dealt to {n} weeks, the other 14 maps are in every week."))
     for n in range(2, 8):
         weeks = [flat(*(std(m) for m in rotating), *(std(m) for m in g)) for g in snake(REST, n)]
         pools.append(weekly(
             f"11-cycle-favorites-{n}w", f"Favorites cycle, {n} weeks", weeks, S(), "cycle-favorites",
-            f"The 9 most played maps are in every week, the other 14 maps are dealt to {n} weeks."))
+            f"The 10 most played maps are in every week, the other 14 maps are dealt to {n} weeks."))
     others = [m for m in MAPS if m not in TOP3]
     for n in range(2, 8):
         weeks = []
@@ -199,12 +201,12 @@ def build():
         "Forest maps get 1 layer, desert maps get all RAAS + best Invasion, Goose Bay (snow) "
         "gets all its layers. Desert and forest end up close to half and half."))
 
-    rising = [m for m in MAPS if trend(m) > 0 and m not in TOP3]
+    rising = [m for m in MAPS if m in NEW or (trend(m) > 0 and m not in TOP3)]
     pools.append(single(
         "15-rising", "Rising and reworked maps",
         flat(*(every(m) for m in rising), [best(m, "RAAS") for m in MAPS if m not in rising]),
         S(), "extra",
-        "Maps outside the big 3 that grew in the last 3 months (" + ", ".join(rising) + ") with all their RAAS "
+        "Maps outside the big 3 that are new or grew in the last 3 months (" + ", ".join(rising) + ") with all their RAAS "
         "and Invasion layers. Other maps with only their best RAAS."))
 
     low_half = MAPS[len(MAPS) // 2:]

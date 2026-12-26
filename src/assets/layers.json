@@ -1,6 +1,6 @@
 {
 "source": "https://github.com/fantinodavide/SquadLayerList (layers.json, Maps[].rawName, biome, mapSize)",
-"fetched": "2026-11-21",
+"fetched": "2026-11-21, OskilRiver 2026-12-26",
 "layers": {
 "AlBasrah_AAS_v1": {
 "map": "AlBasrah",
@@ -559,6 +559,42 @@
 "mode": "RAAS",
 "biome": "FOREST",
 "km": 2.8
+},
+"OskilRiver_AAS_v1": {
+"map": "OskilRiver",
+"mode": "AAS",
+"biome": "FOREST",
+"km": 6.3
+},
+"OskilRiver_AAS_v2": {
+"map": "OskilRiver",
+"mode": "AAS",
+"biome": "FOREST",
+"km": 6.3
+},
+"OskilRiver_Invasion_v1": {
+"map": "OskilRiver",
+"mode": "Invasion",
+"biome": "FOREST",
+"km": 6.3
+},
+"OskilRiver_Invasion_v2": {
+"map": "OskilRiver",
+"mode": "Invasion",
+"biome": "FOREST",
+"km": 6.3
+},
+"OskilRiver_RAAS_v1": {
+"map": "OskilRiver",
+"mode": "RAAS",
+"biome": "FOREST",
+"km": 6.3
+},
+"OskilRiver_RAAS_v2": {
+"map": "OskilRiver",
+"mode": "RAAS",
+"biome": "FOREST",
+"km": 6.3
 },
 "PacificProvingGrounds_AAS_v1": {
 "map": "PacificProvingGrounds",

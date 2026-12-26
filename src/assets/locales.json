@@ -107,6 +107,12 @@
   "zh": "| 地图 | RAAS | Invasion | 最佳 Invasion |",
   "ru": "| Карта | RAAS | Invasion | Лучший Invasion |"
  },
+ "**New map:** {}, {} km, Forest. {} to {}: {} of {} matches ({}%). Layers: ": {
+  "tr": "**Yeni harita:** {}, {} km, orman. {} ile {} arasında {} maç, toplam {} (%{}). Layer'lar: ",
+  "es": "**Mapa nuevo:** {}, {} km, bosque. Del {} al {}: {} de {} partidas ({}%). Layers: ",
+  "zh": "**新地图：**{}，{} km，森林。{} 至 {}：{} 场，共 {} 场（{}%）。图层：",
+  "ru": "**Новая карта:** {}, {} км, лес. С {} по {}: {} из {} матчей ({}%). Слои: "
+ },
  "| none |": {
   "tr": "| yok |",
   "es": "| ninguna |",
@@ -125,11 +131,11 @@
   "zh": "**下降：**",
   "ru": "**Падают:**"
  },
- "Check of the model: the \"today\" pool gives a big 3 share of {}% and a top 5 share of {}%. Real servers in window B: {}% and {}% (of the 23 maps).": {
-  "tr": "Modelin kontrolü: \"bugün\" pool'unda büyük 3 payı %{}, ilk 5 payı %{} çıkıyor. B döneminde gerçek sunucularda %{} ve %{} (23 harita içinde).",
-  "es": "Comprobación del modelo: el pool \"hoy\" da a los 3 grandes una cuota del {}% y al top 5 una del {}%. Servidores reales en el periodo B: {}% y {}% (sobre los 23 mapas).",
-  "zh": "模型校验：“现状”图池得出的三大图占比为 {}%，前五地图占比为 {}%。时段 B 的真实服务器分别为 {}% 和 {}%（按 23 张地图计算）。",
-  "ru": "Проверка модели: в пуле «Сейчас» доля большой тройки составляет {}%, доля топ-5 составляет {}%. На реальных серверах за период B: {}% и {}% (среди 23 карт)."
+ "Check of the model: the \"today\" pool gives a big 3 share of {}% and a top 5 share of {}%. Real servers from {} to {}: {}% and {}% (of the 24 maps).": {
+  "tr": "Modelin kontrolü: \"bugün\" pool'unda büyük 3 payı %{}, ilk 5 payı %{} çıkıyor. {} ile {} arasında gerçek sunucularda %{} ve %{} (24 harita içinde).",
+  "es": "Comprobación del modelo: el pool \"hoy\" da a los 3 grandes una cuota del {}% y al top 5 una del {}%. Servidores reales del {} al {}: {}% y {}% (sobre los 24 mapas).",
+  "zh": "模型校验：“现状”图池得出的三大图占比为 {}%，前五地图占比为 {}%。{} 至 {} 的真实服务器分别为 {}% 和 {}%（按 24 张地图计算）。",
+  "ru": "Проверка модели: в пуле «Сейчас» доля большой тройки составляет {}%, доля топ-5 составляет {}%. На реальных серверах с {} по {}: {}% и {}% (среди 24 карт)."
  },
  "| Pool | Layers | Vote | Big 3 share | Big 3 next round | Big 3 in 3 rounds | Maps / day | Maps / week | RAAS | Rules relaxed |": {
   "tr": "| Pool | Layer | Oylama | Büyük 3 payı | Sonraki raundda büyük 3 | 3 raund içinde büyük 3 | Harita / gün | Harita / hafta | RAAS | Gevşetilen kural |",
@@ -323,11 +329,11 @@
   "zh": "森林地图各 1 个图层，沙漠地图包含全部 RAAS + 最佳 Invasion，Goose Bay（雪地）包含其全部图层。沙漠和森林最终接近各占一半。",
   "ru": "У лесных карт по 1 слою, у пустынных все RAAS + лучший Invasion, у Goose Bay (снег) все её слои. Пустыня и лес получаются почти поровну."
  },
- "Maps outside the big 3 that grew in the last 3 months ({}) with all their RAAS and Invasion layers. Other maps with only their best RAAS.": {
-  "tr": "Büyük 3 dışında son 3 ayda yükselen haritalar ({}), bütün RAAS ve Invasion layer'larıyla. Diğer haritalar yalnız en iyi RAAS'larıyla.",
-  "es": "Mapas fuera de los 3 grandes que crecieron en los últimos 3 meses ({}), con todos sus layers de RAAS e Invasion. Los demás mapas, solo con su mejor RAAS.",
-  "zh": "三大图之外、最近 3 个月占比上升的地图（{}），包含其全部 RAAS 和 Invasion 图层。其他地图只有最佳 RAAS。",
-  "ru": "Карты вне большой тройки, выросшие за последние 3 месяца ({}), со всеми слоями RAAS и Invasion. Остальные карты только с лучшим RAAS."
+ "Maps outside the big 3 that are new or grew in the last 3 months ({}) with all their RAAS and Invasion layers. Other maps with only their best RAAS.": {
+  "tr": "Büyük 3 dışında yeni ya da son 3 ayda yükselen haritalar ({}), bütün RAAS ve Invasion layer'larıyla. Diğer haritalar yalnız en iyi RAAS'larıyla.",
+  "es": "Mapas fuera de los 3 grandes nuevos o que crecieron en los últimos 3 meses ({}), con todos sus layers de RAAS e Invasion. Los demás mapas, solo con su mejor RAAS.",
+  "zh": "三大图之外、新加入或最近 3 个月占比上升的地图（{}），包含其全部 RAAS 和 Invasion 图层。其他地图只有最佳 RAAS。",
+  "ru": "Карты вне большой тройки, новые или выросшие за последние 3 месяца ({}), со всеми слоями RAAS и Invasion. Остальные карты только с лучшим RAAS."
  },
  "The less played half of the maps with all their layers. The popular half with only one RAAS layer each, so they still show up.": {
   "tr": "Haritaların az oynanan yarısı bütün layer'larıyla. Popüler yarı yalnız birer RAAS layer'ıyla, yani yine de çıkıyorlar.",

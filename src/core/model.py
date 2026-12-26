@@ -7,9 +7,9 @@ This is a model, not the game code. Assumptions:
   biome not played in the last MapBiomeSkipRounds.
 - If no layer passes, rules are relaxed in this order: biome, map skip, unique map.
   If still nothing, the slot stays empty.
-- Reroll (CanRegenerateLayerList): when no top 5 map is on the screen, players
+- Reroll (CanRegenerateLayerList): when no top 5 map and no new map is on the screen, players
   reroll with probability REROLL_P. One new screen, no second reroll.
-- Players pick with weight share(map) ** BETA. Invasion layers get INV_F.
+- Players pick with weight share(map) ** BETA (PULL below). Invasion layers get INV_F.
   BETA and INV_F were tuned so the "today" pool gives the real top 5 share.
 - One day = 12 rounds, one week = 84 rounds.
 """
@@ -42,6 +42,16 @@ SHARE = {m: v / sum(MAP_B.values()) * 100 for m, v in MAP_B.items()}
 MAPS = sorted(SHARE, key=SHARE.get, reverse=True)
 TOP3 = set(MAPS[:3])
 TOP5 = set(MAPS[:5])
+
+# Maps newer than window B. They are measured in their own days, and stay out of the top 5
+# until there is a full window. PULL compares them with the other maps in those same days.
+NEW = STATS["new_maps"]
+PULL = dict(SHARE)
+for _m, _v in NEW.items():
+    SHARE[_m] = _v["matches"] / _v["all"] * 100
+    PULL[_m] = _v["matches"] / (_v["all"] - _v["matches"]) * 100
+    LAYER_B.update({f"{_m}_{n.replace(' ', '_')}": c for n, c in _v["layers"]})
+MAPS[5:5] = NEW
 BIOME = {v["map"]: v["biome"] for v in LAYERS.values()}
 KM = {v["map"]: v["km"] for v in LAYERS.values()}
 
@@ -60,7 +70,7 @@ def mode(layer):
 
 
 def weight(layer):
-    return SHARE[mp(layer)] ** BETA * (INV_F if mode(layer) == "Invasion" else 1.0)
+    return PULL[mp(layer)] ** BETA * (INV_F if mode(layer) == "Invasion" else 1.0)
 
 
 class Settings:
@@ -115,7 +125,7 @@ def simulate(schedule, settings, rounds=ROUNDS, seed=7):
         recent = {mp(x) for x in hist[-s.map_skip:]} if s.map_skip else set()
         biomes = {BIOME[mp(x)] for x in hist[-s.biome_skip:]} if s.biome_skip else set()
         ballot, rx, em = make_ballot(rng, pool, recent, biomes, s)
-        if s.reroll and not any(mp(x) in TOP5 for x in ballot) and rng.random() < REROLL_P:
+        if s.reroll and not any(mp(x) in TOP5 or mp(x) in NEW for x in ballot) and rng.random() < REROLL_P:
             rerolls += 1
             ballot, rx, em = make_ballot(rng, pool, recent, biomes, s)
         relaxed += rx
