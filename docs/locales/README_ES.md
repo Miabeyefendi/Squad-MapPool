@@ -20,8 +20,8 @@ Los zips solo contienen archivos de texto (cfg y txt). Los genera `python src/ma
 | Archivo | SHA-256 |
 |---|---|
 | `All-Maps-Best.zip` | `80a081a9ef38b5e34709f97ac53fe3c800dd051b8d40980ceb7437179e0aec7f` |
-| `All-Pools.zip` | `17d300e06350e485c062e312101aea71fcb413858cafe770f278956daa240f60` |
-| `Big-Maps.zip` | `ef4bc2666eedaefc4890526c01e1e38a57a6a1eecf590f1f695c9476ea530cd1` |
+| `All-Pools.zip` | `9eb5b8881442be141f60975040c708d8627de92e896b17ad2a8d052d2c407158` |
+| `Big-Maps.zip` | `9ce5b5bd87b3bedd64d2cdc13c9ffcac3b885d9fca11fe7c6489aa2cdeebe457` |
 | `Biome-Balanced.zip` | `c86256b40411a56c145e7ee44d346b1770f59f3597a3eb562c0c07482d6d135d` |
 | `Default-All-Layers.zip` | `2753a341f4b83df32534cb5af27d1e283d6447888e80ba297dc74cac522a6b3d` |
 | `Descubrimiento.zip` | `c7f32aece862e7bca6b9b5e1de69ee112211f941fb7260ea0568fed3a9ecbe23` |
@@ -37,7 +37,7 @@ Los zips solo contienen archivos de texto (cfg y txt). Los genera `python src/ma
 | `Low-Variety-5-Weeks.zip` | `4ebbd2e51db4e46a618ff79f4d749c4a299c0eb79f99c032825dcdccd5490eb3` |
 | `Low-Variety-6-Weeks.zip` | `d39edf427f52af9682fd48a2d63291c1919c9c0d9e5723f19ec007717004c6a6` |
 | `Low-Variety-7-Weeks.zip` | `be74dd36a28e829222b89607ec5cf67c956da324fa37155a36f7721bbfda1fd0` |
-| `Medium-Maps.zip` | `b8848bf7741fe973ea7da00ace36842b78a13adc893e50d2e61848888203dcba` |
+| `Medium-Maps.zip` | `d0e6c5b579d780e7850a45910cc973aad4d9c30a82d51d771a9418a2e748981b` |
 | `Only-Invasion.zip` | `cfacfa3a9997871320ea98b16960d8007a780898ee137ea499e87afa1f9d9ec9` |
 | `Only-RAAS.zip` | `ffe6cacb614ffd38a907f1318041e2b697d6652e730548c96ba7d8d977d12437` |
 | `Recommended-Day-Evening.zip` | `aaa1af503f114a9409959db7699a34815bf2dd861ad1dbc2de758fff0da6b988` |
@@ -83,8 +83,8 @@ Comprobación del modelo: el pool "hoy" da a los 3 grandes una cuota del 28% y a
 | [Todos los mapas, mejor versión](../../src/configs/pools/04-all-best) | 46 | 5R+1I, salto 3, bioma | 33% | 25% | 65% | 9,1 | 18,5 | 89% | 0% |
 | [Solo RAAS, mejor versión](../../src/configs/pools/05-raas-best) | 24 | 6R+0I, salto 3, bioma | 33% | 26% | 65% | 9,1 | 18,6 | 100% | 0% |
 | [Solo Invasion, mejor versión](../../src/configs/pools/06-invasion-best) | 22 | 0R+6I, salto 3, bioma | 34% | 26% | 67% | 8,9 | 17,3 | 0% | 0% |
-| [Mapas grandes y enormes](../../src/configs/pools/07-size-large) | 35 | 5R+1I, salto 3, bioma | 0% | 0% | 0% | 8,5 | 13,6 | 86% | 52% |
-| [Mapas medianos](../../src/configs/pools/08-size-medium) | 11 | 3R+1I, salto 1 | 97% | 97% | 100% | 3,3 | 3,9 | 80% | 100% |
+| [Mapas grandes y enormes](../../src/configs/pools/07-size-large) | 33 | 5R+1I, salto 3, bioma | 0% | 0% | 0% | 8,2 | 12,9 | 87% | 51% |
+| [Mapas medianos](../../src/configs/pools/08-size-medium) | 15 | 3R+1I, salto 1 | 73% | 66% | 100% | 4,2 | 4,9 | 81% | 10% |
 | [Mapas pequeños](../../src/configs/pools/09-size-small) | 9 | 3R+1I, salto 1 | 0% | 0% | 0% | 4,8 | 5,0 | 84% | 5% |
 | [Ciclo de variedad, 2 semanas](../../src/configs/pools/10-cycle-variety-2w) | 36 | 5R+1I, salto 3, bioma | 20% | 1% | 37% | 8,2 | 15,5 | 82% | 6% |
 | [Ciclo de variedad, 3 semanas](../../src/configs/pools/10-cycle-variety-3w) | 31-34 | 5R+1I, salto 3, bioma | 16% | 0% | 2% | 8,0 | 15,0 | 81% | 11% |
@@ -116,8 +116,8 @@ Comprobación del modelo: el pool "hoy" da a los 3 grandes una cuota del 28% y a
 - **Todos los mapas, mejor versión** (`04-all-best`): Cada mapa una vez: su layer de RAAS y su layer de Invasion más jugados.
 - **Solo RAAS, mejor versión** (`05-raas-best`): El layer de RAAS más jugado de cada mapa. Sin Invasion.
 - **Solo Invasion, mejor versión** (`06-invasion-best`): El layer de Invasion más jugado de cada mapa que tiene Invasion.
-- **Mapas grandes y enormes** (`07-size-large`): Mapas de 4 km o más: Gorodok, BlackCoast, AlBasrah, Manicouagan, GooseBay, Harju, Tallil, Chora, Kohat, Sanxian, Kamdesh, Lashkar, Yehorivka, OskilRiver, Skorpo.
-- **Mapas medianos** (`08-size-medium`): Solo Narva, Mutaha, Fallujah, Anvil. Con 4 mapas no se pueden llenar 6 opciones con mapas distintos, así que hay 4 opciones y UniqueMap=false.
+- **Mapas grandes y enormes** (`07-size-large`): Mapas de 4 km o más: Gorodok, BlackCoast, AlBasrah, Manicouagan, GooseBay, Harju, Tallil, Chora, Kohat, Sanxian, Kamdesh, Lashkar, Yehorivka, Skorpo.
+- **Mapas medianos** (`08-size-medium`): Solo Narva, Mutaha, Fallujah, OskilRiver, Anvil. 4 opciones.
 - **Mapas pequeños** (`09-size-small`): Solo Kokan, Mestia, Sumari, FoolsRoad, Logar. 4 opciones.
 - **Pool de seed (pocos jugadores)** (`13-seed-low-players`): Mapas de RAAS pequeños y rápidos para LayerVotingLowPlayers.cfg, que se usan mientras el servidor se llena.
 - **Equilibrio de biomas** (`14-biome-balanced`): Los mapas de bosque tienen 1 layer, los de desierto todos los de RAAS + el mejor Invasion, y Goose Bay (nieve) todos sus layers. Desierto y bosque quedan casi mitad y mitad.
@@ -142,7 +142,7 @@ Comprobación del modelo: el pool "hoy" da a los 3 grandes una cuota del 28% y a
 - La cuota de los 3 grandes solo baja cuando **no están en la misma pantalla de votación**. Mientras uno de ellos esté en la pantalla, gana la mayoría de las veces, así que añadir más mapas pequeños o más layers de mapas pequeños (Descubrimiento, Equilibrio de biomas) cambia muy poco.
 - Repartir los mapas grandes en el tiempo (planes semanales, día / noche) es lo único que rompe el patrón "Narva, Mutaha, Narva, Mutaha".
 - `MapBiomeSkipRounds=1` tiene un efecto secundario: Goose Bay es el único mapa de nieve, así que puede salir después de cualquier ronda y se juega más. En el pool de día / noche pasa a ser el mapa más jugado (alrededor del 12%). Si esto es un problema, usa `MapBiomeSkipRounds=0` y un `MapSkipRounds` más alto.
-- Con solo 4 o 5 mapas (los pools de tamaño mediano y pequeño) no se puede llenar la pantalla con mapas distintos. Estos pools solo tienen sentido para seed o para eventos.
+- Con solo 5 mapas (los pools de tamaño mediano y pequeño) la pantalla tiene 4 opciones y casi todos los mapas vuelven a salir todo el tiempo. Estos pools solo tienen sentido para seed o para eventos.
 
 ## Datos
 
@@ -193,7 +193,7 @@ Fuente: API de MySquadStats, servidores vanilla. Periodo A: del 2026-05-21 al 20
 | 22 | Lashkar | 218 | 0,9% | -6% | 4,3 km (grande) | Desierto |
 | 23 | Logar | 201 | 0,8% | -14% | 1,8 km (pequeño) | Desierto |
 
-**Mapa nuevo:** OskilRiver, 6,3 km, bosque. Del 2026-12-11 al 2026-12-25: 316 de 3.367 partidas (9,4%). Layers: RAAS v2 (81), RAAS v1 (70), Invasion v2 (59), Invasion v1 (49).
+**Mapa nuevo:** OskilRiver, 6,3 km, bosque. Cuenta como mediano: tiene 5 banderas y cerca de la mitad del mapa está vacía. Del 2026-12-11 al 2026-12-25: 316 de 3.367 partidas (9,4%). Layers: RAAS v2 (81), RAAS v1 (70), Invasion v2 (59), Invasion v1 (49).
 
 **Versiones de layer por mapa** (partidas en el periodo B, primero las más jugadas)
 

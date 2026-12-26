@@ -7,11 +7,14 @@ import os
 import zipfile
 
 REPO = "https://github.com/Miabeyefendi/Squad-MapPool"
-VERSION = "v1.1.0"
+VERSION = "v1.1.1"
 STAMP = (2026, 12, 26, 0, 0, 0)
-NEWS = ("**New in 1.1.0:** Oskil River, the map from Squad 10.7. It is in every pool except Medium-Maps, Small-Maps and "
-        "Seed-Low-Players. In the Variety and Low-Variety cycles it is only in some of the weeks. If you already use a pool from "
-        "1.0.0, replace the `LayerVoting*.cfg` files. The VoteConfig lines are the same.")
+NEWS = ("**New in 1.1.1:** Oskil River counts as a medium map now, because it has 5 flags and about half of the map is empty. "
+        "It moved from Big-Maps to Medium-Maps. Medium-Maps has 5 maps with it, so its VoteConfig line changed to "
+        "`UniqueMap=true`. The other pools have the same layers as in 1.1.0.\n\n"
+        "**New in 1.1.0:** Oskil River, the map from Squad 10.7. It is in every pool except Big-Maps, Small-Maps and "
+        "Seed-Low-Players. In the Variety and Low-Variety cycles it is only in some of the weeks. Coming from 1.0.0, "
+        "replace the `LayerVoting*.cfg` files.")
 
 # key -> (zip name, what it does, good for)
 INFO = {
@@ -25,9 +28,9 @@ INFO = {
                     "A clean all-maps pool without the weak layer versions."),
     "05-raas-best": ("Only-RAAS", "Most played RAAS layer of every map. No Invasion.", "RAAS only servers."),
     "06-invasion-best": ("Only-Invasion", "Most played Invasion layer of every map. No RAAS.", "Invasion nights or Invasion servers."),
-    "07-size-large": ("Big-Maps", "Only maps of 4 km and more (Gorodok, Black Coast, Yehorivka, Oskil River and more).",
+    "07-size-large": ("Big-Maps", "Only maps of 4 km and more (Gorodok, Black Coast, Yehorivka, Skorpo and more).",
                       "Vehicle heavy servers and long rounds."),
-    "08-size-medium": ("Medium-Maps", "Only Narva, Mutaha, Fallujah and Anvil. 4 vote options.", "Events. Too few maps for every day."),
+    "08-size-medium": ("Medium-Maps", "Only Narva, Mutaha, Fallujah, Oskil River and Anvil. 4 vote options.", "Events. Too few maps for every day."),
     "09-size-small": ("Small-Maps", "Only Sumari, Logar, Fools Road, Mestia and Kokan. 4 vote options.",
                       "Infantry events. Too few maps for every day."),
     "13-seed-low-players": ("Seed-Low-Players", "Small, fast RAAS maps while the server fills up (LayerVotingLowPlayers.cfg).",

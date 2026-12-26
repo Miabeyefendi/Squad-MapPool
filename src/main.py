@@ -150,7 +150,8 @@ def data_block():
                     [(i + 1, m, f"{model.MAP_B[m]:,}", f"{SHARE[m]:.1f}%", f"{trend(m):+.0f}%",
                       f"{model.KM[m]} km ({size_class(m)})", BIOME[m].title()) for i, m in enumerate(x for x in MAPS if x not in NEW)]), ""]
     for m, v in NEW.items():
-        parts += [f"**New map:** {m}, {model.KM[m]} km, {BIOME[m].title()}. {v['period'][0]} to {v['period'][1]}: "
+        parts += [f"**New map:** {m}, {model.KM[m]} km, {BIOME[m].title()}. Counted as {size_class(m)}: "
+                  f"5 flags, and about half of the map is empty. {v['period'][0]} to {v['period'][1]}: "
                   f"{v['matches']:,} of {v['all']:,} matches ({SHARE[m]:.1f}%). Layers: "
                   + ", ".join(f"{n} ({c})" for n, c in v["layers"]) + ".", ""]
     rows = []

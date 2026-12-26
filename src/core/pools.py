@@ -151,9 +151,8 @@ def build():
         "Maps of 4 km and more: " + ", ".join(by_size["large"] + by_size["massive"]) + "."))
     pools.append(single(
         "08-size-medium", "Medium maps", flat(*(every(m) for m in by_size["medium"])),
-        S(raas=3, invasion=1, map_skip=1, biome_skip=0, unique=False), "size",
-        "Only " + ", ".join(by_size["medium"]) + ". 4 maps can not fill 6 options with "
-        "different maps, so 4 options and UniqueMap=false."))
+        S(raas=3, invasion=1, map_skip=1, biome_skip=0), "size",
+        "Only " + ", ".join(by_size["medium"]) + ". 4 options."))
     pools.append(single(
         "09-size-small", "Small maps", flat(*(every(m) for m in by_size["small"])),
         S(raas=3, invasion=1, map_skip=1, biome_skip=0), "size",

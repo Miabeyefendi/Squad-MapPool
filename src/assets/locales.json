@@ -107,11 +107,11 @@
   "zh": "| 地图 | RAAS | Invasion | 最佳 Invasion |",
   "ru": "| Карта | RAAS | Invasion | Лучший Invasion |"
  },
- "**New map:** {}, {} km, Forest. {} to {}: {} of {} matches ({}%). Layers: ": {
-  "tr": "**Yeni harita:** {}, {} km, orman. {} ile {} arasında {} maç, toplam {} (%{}). Layer'lar: ",
-  "es": "**Mapa nuevo:** {}, {} km, bosque. Del {} al {}: {} de {} partidas ({}%). Layers: ",
-  "zh": "**新地图：**{}，{} km，森林。{} 至 {}：{} 场，共 {} 场（{}%）。图层：",
-  "ru": "**Новая карта:** {}, {} км, лес. С {} по {}: {} из {} матчей ({}%). Слои: "
+ "**New map:** {}, {} km, Forest. Counted as medium: 5 flags, and about half of the map is empty. {} to {}: {} of {} matches ({}%). Layers: ": {
+  "tr": "**Yeni harita:** {}, {} km, orman. Orta boy sayılır: 5 bayrağı var ve haritanın yaklaşık yarısı boş. {} ile {} arasında {} maç, toplam {} (%{}). Layer'lar: ",
+  "es": "**Mapa nuevo:** {}, {} km, bosque. Cuenta como mediano: tiene 5 banderas y cerca de la mitad del mapa está vacía. Del {} al {}: {} de {} partidas ({}%). Layers: ",
+  "zh": "**新地图：**{}，{} km，森林。按中型地图计算：只有 5 个旗点，而且大约一半的地图是空地。{} 至 {}：{} 场，共 {} 场（{}%）。图层：",
+  "ru": "**Новая карта:** {}, {} км, лес. Считается средней: на ней 5 флагов, и примерно половина карты пустая. С {} по {}: {} из {} матчей ({}%). Слои: "
  },
  "| none |": {
   "tr": "| yok |",
@@ -304,12 +304,6 @@
   "es": "Mapas de 4 km o más: {}.",
   "zh": "4 km 及以上的地图：{}。",
   "ru": "Карты от 4 км: {}."
- },
- "Only {}. 4 maps can not fill 6 options with different maps, so 4 options and UniqueMap=false.": {
-  "tr": "Yalnız {}. 4 harita, 6 seçeneği farklı haritalarla dolduramaz. Bu yüzden 4 seçenek ve UniqueMap=false.",
-  "es": "Solo {}. Con 4 mapas no se pueden llenar 6 opciones con mapas distintos, así que hay 4 opciones y UniqueMap=false.",
-  "zh": "仅 {}。4 张地图无法用不同的地图填满 6 个选项，所以设为 4 个选项，并且 UniqueMap=false。",
-  "ru": "Только {}. 4 карты не могут заполнить 6 вариантов разными картами, поэтому вариантов 4 и UniqueMap=false."
  },
  "Only {}. 4 options.": {
   "tr": "Yalnız {}. 4 seçenek.",

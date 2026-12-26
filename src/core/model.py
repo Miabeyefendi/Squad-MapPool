@@ -57,6 +57,8 @@ KM = {v["map"]: v["km"] for v in LAYERS.values()}
 
 
 def size_class(m):
+    if m in NEW:
+        return NEW[m]["size"]
     km = KM[m]
     return "small" if km <= 2.5 else "medium" if km <= 3.2 else "large" if km < 6 else "massive"
 
